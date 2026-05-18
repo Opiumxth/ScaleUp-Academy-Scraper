@@ -1,0 +1,1856 @@
+(venv) ~/Projects/ScaleUpAcademyScraperV02
+▶ python3 scripts/download_lesson_hls.py --urls urls.txt --cookies cookies.txt --out-root outputs --log-dir logs --cleanup --continue-on-error --delay-on-error 3
+[1/55] Processing 75582fe4166945a58e76341ba024978b
+Saved outputs/75582fe4166945a58e76341ba024978b/output.mp4
+[2/55] Processing daef9c6bf5454e258cf01123a69c9294
+Downloaded 25/95 segments
+Downloaded 50/95 segments
+Downloaded 75/95 segments
+Downloaded 25/96 segments
+Downloaded 50/96 segments
+Downloaded 75/96 segments
+Saved outputs/daef9c6bf5454e258cf01123a69c9294/output.mp4
+[3/55] Processing af38d7bbcd84442ebe351d5b1029b78e
+Downloaded 25/64 segments
+Downloaded 50/64 segments
+Downloaded 25/66 segments
+Downloaded 50/66 segments
+Saved outputs/af38d7bbcd84442ebe351d5b1029b78e/output.mp4
+[4/55] Processing 76a2d1e258b440e282a36aa02ff031d8
+Downloaded 25/118 segments
+Downloaded 50/118 segments
+Downloaded 75/118 segments
+Downloaded 100/118 segments
+Downloaded 25/118 segments
+Downloaded 50/118 segments
+Downloaded 75/118 segments
+Downloaded 100/118 segments
+Saved outputs/76a2d1e258b440e282a36aa02ff031d8/output.mp4
+[5/55] Processing dc936462a0714896882887d88e8d37d1
+Downloaded 25/35 segments
+Downloaded 25/35 segments
+Saved outputs/dc936462a0714896882887d88e8d37d1/output.mp4
+[6/55] Processing b1b41691d46e4984a61d23da8f092880
+Failed b1b41691d46e4984a61d23da8f092880: APIRequestContext.get: Request timed out after 30000ms
+Call log:
+→ GET https://luna.loom.com/id/7751e75b05ce4a5886ab2fe53fba2bf1/rev/84d6a65be16e0234a266b6de62ecdc842866cfe83aa02167f6aa99c694e8de059/resource/hls/7751e75b05ce4a5886ab2fe53fba2bf1-video-14.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9sdW5hLmxvb20uY29tL2lkLzc3NTFlNzViMDVjZTRhNTg4NmFiMmZlNTNmYmEyYmYxL3Jldi84NGQ2YTY1YmUxNmUwMjM0YTI2NmI2ZGU2MmVjZGM4NDI4NjZjZmU4M2FhMDIxNjdmNmFhOTljNjk0ZThkZTA1OS9yZXNvdXJjZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzc5MTE5ODM2fX19XX0_&Signature=sceyw8VLoJ8joEpCdzOUH9T3sG0elEIpkGES5sO92knGcuk0VuRIBrjQ00HR74fTHmI81oAuxwi-iNN4VZNhemk2q4n1fVBd0-ilTnhx7EETkFUg--Z9rjyRamOJFhnC698UiHbZWxTGDlNHEPi1Vdu6Mp6MdO4m93CE83GfK2DVsxESl0kgXBfcw0srTJrB-rZvO2e2pGy0-Z82bRTZFMH6WeGRa%7EyNSoKMlbLRSOCZ1u7y0H2VygbtoXTzDE6uRy6i9uJPHzksSB33peK31v8swmYTGFT3pNf66eNEY1g6eDfFijdrBvwIHQXUrArxDETj9WsP3qj2O3mji7fN7w__&Key-Pair-Id=APKAJQIC5BGSW7XXK7FQ
+  -   user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+  -   accept: */*
+  -   accept-encoding: gzip,deflate,br
+  -   Referer: https://www.skool.com/scaleup-academy/classroom/bfba8181?md=b1b41691d46e4984a61d23da8f092880
+  -   cookie: loom_anon_comment=cd76a50b97144bc6971f25d3f7c974a2; ajs_anonymous_id=%22cd76a50b97144bc6971f25d3f7c974a2%22
+  - ← 200 OK
+  -   content-type: video/MP2T
+  -   transfer-encoding: chunked
+  -   connection: keep-alive
+  -   x-powered-by: Express
+  -   access-control-allow-origin: *
+  -   accept-ranges: none
+  -   cache-control: max-age=172800, s-maxage=172800
+  -   date: Sun, 17 May 2026 16:00:00 GMT
+  -   x-cache: Miss from cloudfront
+  -   via: 1.1 9d599e6520e520abd2fb234fbff43d4e.cloudfront.net (CloudFront)
+  -   x-amz-cf-pop: LIM50-P4
+  -   alt-svc: h3=":443"; ma=86400
+  -   x-amz-cf-id: o7NnVP0IsnwlNAq1mjnl4E_CHGB-_WbCXho4K72G8Ju8X9EJZSGavg==
+  -   referrer-policy: strict-origin-when-cross-origin
+  -   x-content-type-options: nosniff
+  -   strict-transport-security: max-age=31536000; includeSubDomains; preload
+  -   x-cdn: cloudfront
+  -   server-timing: cdn-upstream-layer;desc="REC",cdn-upstream-dns;dur=0,cdn-upstream-connect;dur=0,cdn-upstream-fbl;dur=276,cdn-cache-miss,cdn-pop;desc="LIM50-P4",cdn-rid;desc="o7NnVP0IsnwlNAq1mjnl4E_CHGB-_WbCXho4K72G8Ju8X9EJZSGavg==",cdn-downstream-fbl;dur=446
+
+[7/55] Processing 413e43103b564179be3b34d1f9746460
+Failed 413e43103b564179be3b34d1f9746460: APIRequestContext.get: Request timed out after 30000ms
+Call log:
+→ GET https://luna.loom.com/id/4a63b14c40864a97b9413872104f77d8/rev/866205a5b13bd8b3edc91d719fddc2ce5caeac7b4c52340cddedc7b77b2ac5173/resource/hls/mediaplaylist-video-bitrate3200.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9sdW5hLmxvb20uY29tL2lkLzRhNjNiMTRjNDA4NjRhOTdiOTQxMzg3MjEwNGY3N2Q4L3Jldi84NjYyMDVhNWIxM2JkOGIzZWRjOTFkNzE5ZmRkYzJjZTVjYWVhYzdiNGM1MjM0MGNkZGVkYzdiNzdiMmFjNTE3My9yZXNvdXJjZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzc5MTIwMDQ2fX19XX0_&Signature=DUzxwrXAJVtUi4AkZbrgSx1PfsAu8svX4YR3B2f7%7Ers-aKRlOEqKji5MbRQdFY6RRcYsK1xXv%7En-d8sEbEOWkY-c-n4F2mhoNdR0iBl3xSNGB%7EoeyItbX7%7ExDvOXobMbedGxNpUjFKxq5CoLCKNFMKkRbGZgKh7SjJQP7H2-N47oWSqF38PtLdFJY%7EIHEpi-JVPQ-RkB4mI2OnccBmkOxaQeFsrEkN3RyFOFCsrSvKtHX%7EHwcEkblecYT93cja8F5pfEcsz-iPsfI-t%7E3EITePy%7E6gcu3Jhlw65wwMzcI7e2KbxJ1EonDU5iLCyD1MM8YYC2y-kJqwe-ZuMs4Ar%7EnA__&Key-Pair-Id=APKAJQIC5BGSW7XXK7FQ
+  -   user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+  -   accept: */*
+  -   accept-encoding: gzip,deflate,br
+  -   Referer: https://www.skool.com/scaleup-academy/classroom/70a50f0f?md=413e43103b564179be3b34d1f9746460
+  -   cookie: loom_anon_comment=cd76a50b97144bc6971f25d3f7c974a2; ajs_anonymous_id=%22cd76a50b97144bc6971f25d3f7c974a2%22
+
+[8/55] Processing 653abcc868e144e6b7816129617c32e9
+Failed 653abcc868e144e6b7816129617c32e9: APIRequestContext.get: Request timed out after 30000ms
+Call log:
+→ GET https://luna.loom.com/id/9c427790ebf644e0a73c1c7cf93b6fc3/rev/848cf665aaf438896e12b7958c0c521d931485b70904c85af399f625bf4752aff/resource/hls/9c427790ebf644e0a73c1c7cf93b6fc3-video-11.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9sdW5hLmxvb20uY29tL2lkLzljNDI3NzkwZWJmNjQ0ZTBhNzNjMWM3Y2Y5M2I2ZmMzL3Jldi84NDhjZjY2NWFhZjQzODg5NmUxMmI3OTU4YzBjNTIxZDkzMTQ4NWI3MDkwNGM4NWFmMzk5ZjYyNWJmNDc1MmFmZi9yZXNvdXJjZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzc5MTIwMDk3fX19XX0_&Signature=ewKTfVORSjnTgC5Afm0i3lVflHIhBsDA38E6KRXG9oZ920hnrYrPH6Cdu9bXXrfNiD4Vmck-wE3acytb8MqJr4zwWgDTUpM6rhvRANAuc0PqP8o3Q7AzZAQLTEGAZ2y5nU1HM04ewG4fNBWNQtfZ4l5FuCI2dFcghEIS25ClQla9nF0jXFypaFCcoZ0tV8fZ5zmX7qiF%7EbqWC%7Eu-ZQsiWGHBp6Ur1SsEacw%7EbX
+BzqIW5pC%7EbduPi17w4hbGNndnASmBnR1OFCEzVqqUFwK1CrO%7EjcL4wwbDJNgYxwjBQwuTC3YGayOKFVyDIe4YktbS2vNUSpDwmDaAMnW5vPTMLFQ__&Key-Pair-Id=APKAJQIC5BGSW7XXK7FQ
+  -   user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+  -   accept: */*
+  -   accept-encoding: gzip,deflate,br
+  -   Referer: https://www.skool.com/scaleup-academy/classroom/70a50f0f?md=653abcc868e144e6b7816129617c32e9
+  -   cookie: loom_anon_comment=cd76a50b97144bc6971f25d3f7c974a2; ajs_anonymous_id=%22cd76a50b97144bc6971f25d3f7c974a2%22
+
+[9/55] Processing 803ae13062eb48a8b966eca419e556ee
+Downloaded 25/31 segments
+Downloaded 25/34 segments
+Saved outputs/803ae13062eb48a8b966eca419e556ee/output.mp4
+[10/55] Processing 653afde642314a8588603c7402891be8
+Downloaded 25/128 segments
+Downloaded 50/128 segments
+Downloaded 75/128 segments
+Downloaded 100/128 segments
+Downloaded 125/128 segments
+Downloaded 25/129 segments
+Downloaded 50/129 segments
+Downloaded 75/129 segments
+Downloaded 100/129 segments
+Downloaded 125/129 segments
+Saved outputs/653afde642314a8588603c7402891be8/output.mp4
+[11/55] Processing b3ebab5c104e4e21bf1924f0383f9f28
+Downloaded 25/52 segments
+Downloaded 50/52 segments
+Downloaded 25/52 segments
+Downloaded 50/52 segments
+Saved outputs/b3ebab5c104e4e21bf1924f0383f9f28/output.mp4
+[12/55] Processing 0c838d8a7e584408bf2736738c83a044
+Downloaded 25/60 segments
+Downloaded 50/60 segments
+Downloaded 25/60 segments
+Downloaded 50/60 segments
+Saved outputs/0c838d8a7e584408bf2736738c83a044/output.mp4
+[13/55] Processing 202c6ddc5da94758a786c846c7c04ee0
+Downloaded 25/83 segments
+Downloaded 50/83 segments
+Downloaded 75/83 segments
+Downloaded 25/55 segments
+Downloaded 50/55 segments
+Saved outputs/202c6ddc5da94758a786c846c7c04ee0/output.mp4
+[14/55] Processing 1ac4488fc2484003bd293a4cf3d50002
+Downloaded 25/75 segments
+Downloaded 50/75 segments
+Downloaded 75/75 segments
+Downloaded 25/50 segments
+Downloaded 50/50 segments
+Saved outputs/1ac4488fc2484003bd293a4cf3d50002/output.mp4
+[15/55] Processing ad6f5f93da324ef7a5e4fc22ae3ae0df
+Downloaded 25/58 segments
+Downloaded 50/58 segments
+Downloaded 25/39 segments
+Saved outputs/ad6f5f93da324ef7a5e4fc22ae3ae0df/output.mp4
+[16/55] Processing 85a62fd1112e4ec6ab0076c04e86512e
+Downloaded 25/41 segments
+Downloaded 25/41 segments
+Saved outputs/85a62fd1112e4ec6ab0076c04e86512e/output.mp4
+[17/55] Processing a1f25b22b8d24c889243674443336f9d
+Downloaded 25/129 segments
+Downloaded 50/129 segments
+Downloaded 75/129 segments
+Downloaded 100/129 segments
+Downloaded 125/129 segments
+Downloaded 25/129 segments
+Downloaded 50/129 segments
+Downloaded 75/129 segments
+Downloaded 100/129 segments
+Downloaded 125/129 segments
+Saved outputs/a1f25b22b8d24c889243674443336f9d/output.mp4
+[18/55] Processing e99e858eea59430eb71c9dad0410ded2
+Downloaded 25/58 segments
+Downloaded 50/58 segments
+Downloaded 25/58 segments
+Downloaded 50/58 segments
+Saved outputs/e99e858eea59430eb71c9dad0410ded2/output.mp4
+[19/55] Processing bae3011b50af42f9a6529873e78d3051
+Downloaded 25/46 segments
+Downloaded 25/46 segments
+Saved outputs/bae3011b50af42f9a6529873e78d3051/output.mp4
+[20/55] Processing edad05e2bf1644ed9323aec2753bf541
+Downloaded 25/65 segments
+Downloaded 50/65 segments
+Downloaded 25/65 segments
+Downloaded 50/65 segments
+Saved outputs/edad05e2bf1644ed9323aec2753bf541/output.mp4
+[21/55] Processing 8246798e4bf945f7ab9a31301d0dc4df
+Downloaded 25/42 segments
+Saved outputs/8246798e4bf945f7ab9a31301d0dc4df/output.mp4
+[22/55] Processing fdc280a222a341d19e731a735b039320
+Downloaded 25/139 segments
+Downloaded 50/139 segments
+Downloaded 75/139 segments
+Downloaded 100/139 segments
+Downloaded 125/139 segments
+Downloaded 25/144 segments
+Downloaded 50/144 segments
+Downloaded 75/144 segments
+Downloaded 100/144 segments
+Downloaded 125/144 segments
+Saved outputs/fdc280a222a341d19e731a735b039320/output.mp4
+[23/55] Processing 4713ec4eaee744b6857f1d5a104b3e9c
+Downloaded 25/278 segments
+Downloaded 50/278 segments
+Downloaded 75/278 segments
+Downloaded 100/278 segments
+Downloaded 125/278 segments
+Downloaded 150/278 segments
+Downloaded 175/278 segments
+Downloaded 200/278 segments
+Downloaded 225/278 segments
+Downloaded 250/278 segments
+Downloaded 275/278 segments
+Downloaded 25/281 segments
+Downloaded 50/281 segments
+Downloaded 75/281 segments
+Downloaded 100/281 segments
+Downloaded 125/281 segments
+Downloaded 150/281 segments
+Downloaded 175/281 segments
+Downloaded 200/281 segments
+Downloaded 225/281 segments
+Downloaded 250/281 segments
+Downloaded 275/281 segments
+Saved outputs/4713ec4eaee744b6857f1d5a104b3e9c/output.mp4
+[24/55] Processing b3023a1b398c4db2b4df2b4d1cfc60f0
+Downloaded 25/67 segments
+Downloaded 50/67 segments
+Downloaded 25/67 segments
+Downloaded 50/67 segments
+Saved outputs/b3023a1b398c4db2b4df2b4d1cfc60f0/output.mp4
+[25/55] Processing 1b3dd0f6519f4cdd8f4c6b9375ce2a60
+Downloaded 25/73 segments
+Downloaded 50/73 segments
+Downloaded 25/73 segments
+Downloaded 50/73 segments
+Saved outputs/1b3dd0f6519f4cdd8f4c6b9375ce2a60/output.mp4
+[26/55] Processing 458b749d427c47f1bb33a8f3b65d3373
+Downloaded 25/203 segments
+Downloaded 50/203 segments
+Failed 458b749d427c47f1bb33a8f3b65d3373: APIRequestContext.get: Request timed out after 30000ms
+Call log:
+→ GET https://luna.loom.com/id/c29699392b154d129d44ced08145f9ac/rev/87f7b86a66ad72e85bb38df476f052406d922bb27f4911d4a1bb35fbc0f5356a8/resource/hls/c29699392b154d129d44ced08145f9ac-video-73.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9sdW5hLmxvb20uY29tL2lkL2MyOTY5OTM5MmIxNTRkMTI5ZDQ0Y2VkMDgxNDVmOWFjL3Jldi84N2Y3Yjg2YTY2YWQ3MmU4NWJiMzhkZjQ3NmYwNTI0MDZkOTIyYmIyN2Y0OTExZDRhMWJiMzVmYmMwZjUzNTZhOC9yZXNvdXJjZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzc5MTIzNDM4fX19XX0_&Signature=MzFZZMs89gsOLjQ019Kst2N5u%7EOZsn%7Emut1Tuef7MnZS3YgV0%7EvxBqcnb9CYSTbCx7pXQGmU%7ENbIZPaWydgcLUpU5SPoo9VtpgfIimMpUux-1Jn7qnYqv0sQ2dZdDPMROnq0u-sGeCZxAfntO6tiG66LY5JPyRRdSs%7EuHqL2VTMXXU%7EgxH9FLMJHmFKaWdGxBZQvVbWh3sAqxLL79dNRG09o-qOtdY%7E-Q2QRaRITOBK5VpET1L4U4xb5zcndHC3qT8mzX-qTtZQQU7rU-CG4hl2WG7zHJ52flmF5bqTRan1Ya0zZI7ZsM%7E5u%7EPfPnItNkbDxvaTvmuyv5OUEEyOGOQ__&Key-Pair-Id=APKAJQIC5BGSW7XXK7FQ
+  -   user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+  -   accept: */*
+  -   accept-encoding: gzip,deflate,br
+  -   Referer: https://www.skool.com/scaleup-academy/classroom/7cfb756c?md=458b749d427c47f1bb33a8f3b65d3373
+  -   cookie: loom_anon_comment=cd76a50b97144bc6971f25d3f7c974a2; ajs_anonymous_id=%22cd76a50b97144bc6971f25d3f7c974a2%22
+
+[27/55] Processing 6e33539b77974feb89b469029c4d9bac
+Failed 6e33539b77974feb89b469029c4d9bac: APIRequestContext.get: Request timed out after 30000ms
+Call log:
+→ GET https://luna.loom.com/id/57d4bccfed89434d84508ea2627a5993/rev/84b72eba76705ebe72787609393304dac0a76ebe872e9252624812214dffae142/resource/hls/57d4bccfed89434d84508ea2627a5993-video-12.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9sdW5hLmxvb20uY29tL2lkLzU3ZDRiY2NmZWQ4OTQzNGQ4NDUwOGVhMjYyN2E1OTkzL3Jldi84NGI3MmViYTc2NzA1ZWJlNzI3ODc2MDkzOTMzMDRkYWMwYTc2ZWJlODcyZTkyNTI2MjQ4MTIyMTRkZmZhZTE0Mi9yZXNvdXJjZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzc5MTIzNjQ0fX19XX0_&Signature=IA4oIU55YnClYGprD4iesz5hqWi3cXYvDcuBMyIam4IAIajwa62tt6te9zvIUpEALhysx%7EL8jDurCCvLJLw9EPpY1KfmC7vJW2J32KAZMti2YpWwghJ0y5vt%7EpP3N1OrG1oRdXR5%7EkNfvPun-V5nYlI%7Eax2RaHZBSikQ-IMf-RjqsWkvzS6Nbkx04AGmiX1SXQXqg-7Qb4dV9IAqgDSBE7sX7s4RamJqO33nYpGQCD6Jb1MO1LKIsPLVNhnG7EfEybomM5HJqFzvrIRJeFZbQZtX4%7ElSwKFQF%7EtzVgI7BxBdNbThTGQH00y8Izca3eGVM3gDs7UF5rBdcYlJVrbscA__&Key-Pair-Id=APKAJQIC5BGSW7XXK7FQ
+  -   user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+  -   accept: */*
+  -   accept-encoding: gzip,deflate,br
+  -   Referer: https://www.skool.com/scaleup-academy/classroom/7cfb756c?md=6e33539b77974feb89b469029c4d9bac
+  -   cookie: loom_anon_comment=cd76a50b97144bc6971f25d3f7c974a2; ajs_anonymous_id=%22cd76a50b97144bc6971f25d3f7c974a2%22
+
+[28/55] Processing a297b99d57e942f0a85a0cf195053af0
+Downloaded 25/87 segments
+Downloaded 50/87 segments
+Downloaded 75/87 segments
+Downloaded 25/89 segments
+Downloaded 50/89 segments
+Downloaded 75/89 segments
+Saved outputs/a297b99d57e942f0a85a0cf195053af0/output.mp4
+[29/55] Processing e28ed56d12314b26bbd1cd5ed5acf93a
+Downloaded 25/101 segments
+Failed e28ed56d12314b26bbd1cd5ed5acf93a: APIRequestContext.get: Request timed out after 30000ms
+Call log:
+→ GET https://luna.loom.com/id/dac08e4bd33d4379a3810d8d90072b0e/rev/87f9fbb41cfd6b6a67f3a9a297c4519dcad30d172669d710dc5911d653579c1e8/resource/hls/dac08e4bd33d4379a3810d8d90072b0e-video-43.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9sdW5hLmxvb20uY29tL2lkL2RhYzA4ZTRiZDMzZDQzNzlhMzgxMGQ4ZDkwMDcyYjBlL3Jldi84N2Y5ZmJiNDFjZmQ2YjZhNjdmM2E5YTI5N2M0NTE5ZGNhZDMwZDE3MjY2OWQ3MTBkYzU5MTFkNjUzNTc5YzFlOC9yZXNvdXJjZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzc5MTI0MjQ4fX19XX0_&Signature=EFYwDG7jJJo1PRyhfJgYmYnl4ahliXtlzMjO8cEoxERxe6lMz4ScSkkxsXBELxFjzdEt36TmvX3H12vH%7EL0P2YmtHMTLNrrucwYI-ZqgKftrV8yaQpI9dU%7E4aZ8%7E6nSeWwB1BDPGkCmhkuD7OiDDncMDGp4Gg60RvNmuZxC2Ty0qgODiEthN60G1zVYTcVhPDI5CpbDgyCs5q2Ef5fzaTJbdkWmY5VSHx9PDoepBgWvUYLixnm-A%7EMzC7%7ENYEoFiO3Nl3M4sIVbalBp3IqjNTyvHbO4j4D0ddCkxTQa6x3rArofZZFESM4O7ODVVYlQwpYxZ4BIWBLFMi0-BhyXOoA__&Key-Pair-Id=APKAJQIC5BGSW7XXK7FQ
+  -   user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+  -   accept: */*
+  -   accept-encoding: gzip,deflate,br
+  -   Referer: https://www.skool.com/scaleup-academy/classroom/7cfb756c?md=e28ed56d12314b26bbd1cd5ed5acf93a
+  -   cookie: loom_anon_comment=cd76a50b97144bc6971f25d3f7c974a2; ajs_anonymous_id=%22cd76a50b97144bc6971f25d3f7c974a2%22
+
+[30/55] Processing 8e4f0226103e4d87a428f2038867b910
+Downloaded 25/53 segments
+Downloaded 50/53 segments
+Downloaded 25/54 segments
+Downloaded 50/54 segments
+Saved outputs/8e4f0226103e4d87a428f2038867b910/output.mp4
+[31/55] Processing 49ee86dc898e4c0a958d0396eacc04c2
+Downloaded 25/163 segments
+Downloaded 50/163 segments
+Failed 49ee86dc898e4c0a958d0396eacc04c2: APIRequestContext.get: Request timed out after 30000ms
+Call log:
+→ GET https://luna.loom.com/id/da2ffbc9c1cc4f53baaa6d2eee263051/rev/875dcab91ce80e91d56945b0e74da83568cb39db7ff695277a182d0a413666142/resource/hls/da2ffbc9c1cc4f53baaa6d2eee263051-video-56.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9sdW5hLmxvb20uY29tL2lkL2RhMmZmYmM5YzFjYzRmNTNiYWFhNmQyZWVlMjYzMDUxL3Jldi84NzVkY2FiOTFjZTgwZTkxZDU2OTQ1YjBlNzRkYTgzNTY4Y2IzOWRiN2ZmNjk1Mjc3YTE4MmQwYTQxMzY2NjE0Mi9yZXNvdXJjZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzc5MTI0Nzc5fX19XX0_&Signature=qjaXYsUqDNSMNiFK%7EdJDh9xvIbFS8o%7Ekl6xpmLan5p0NxW8QE0h2grzpP1S1qFu2ujB3htgdGEb5t23nxf8dax7J3hX-4Vk3vFHQViLCHek-1swf9xXrH6RdPYh5quk%7EDqo%7EKP0sg42kvxZdnDOq88SsJm%7EaV6zUP9c0lzPyYeXXgpMIb7x0Ac4bVCF-JuvJmK-oh9Z1ElAGxExWElWyIR4WOVyM4EFa35HOpdZaH02aWID2h5pSbRI7TUmgb1uekThba7FRCqZaLo%7EcQYEFnJzt8Q6lQWHdMknS-9v92e0cZj-cJUb8Kisdrq-SFa%7EJdgzh-zEF7YbwKmaPoBWBcg__&Key-Pair-Id=APKAJQIC5BGSW7XXK7FQ
+  -   user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+  -   accept: */*
+  -   accept-encoding: gzip,deflate,br
+  -   Referer: https://www.skool.com/scaleup-academy/classroom/7cfb756c?md=49ee86dc898e4c0a958d0396eacc04c2
+  -   cookie: loom_anon_comment=cd76a50b97144bc6971f25d3f7c974a2; ajs_anonymous_id=%22cd76a50b97144bc6971f25d3f7c974a2%22
+
+[32/55] Processing d0c1a4a7a1f841d587f6b0b8342848a0
+Failed d0c1a4a7a1f841d587f6b0b8342848a0: APIRequestContext.get: Request timed out after 30000ms
+Call log:
+→ GET https://luna.loom.com/id/311a0933cbb543f98a001704f8834e22/rev/80713c3b68e5785959d019a0b189db9bb732d520997541744b4364a26b9add564/resource/hls/media-clip0-video-19.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9sdW5hLmxvb20uY29tL2lkLzMxMWEwOTMzY2JiNTQzZjk4YTAwMTcwNGY4ODM0ZTIyL3Jldi84MDcxM2MzYjY4ZTU3ODU5NTlkMDE5YTBiMTg5ZGI5YmI3MzJkNTIwOTk3NTQxNzQ0YjQzNjRhMjZiOWFkZDU2NC9yZXNvdXJjZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzc5MTI1MDM3fX19XX0_&Signature=Kq6b7yBGR4d08QZoPMXshWN3twtMqaJcp29QuFyAlL%7EyawCsXn-8JZF3mkZX3RmR-PcKTxGuMIcAvcIVpo4LrWmyRPKIThPEi4lcmDcMZCbKCQIDpnv2kxjJZWcdOLAEtRRmxwQLrV0K6a97-z1Jz14Pjr-2RmoHECzyKC4egWSV4AKJKaxgqORnRFMxCSLjTXu3Msx0DRrkVxHc7apqc7Ye0Nmhb6ccYpWWolXiqVRn3TjoW7%7EDtWI80pr-vfEfI8VBL%7EcmF0NdtlCVYIV3C68CUy9e0QjlStGlYt1MQgtXIlcXiIuGuppntKjqsvSFJKfDgRwWV0LGLCw5ZQucZA__&Key-Pair-Id=APKAJQIC5BGSW7XXK7FQ
+  -   user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+  -   accept: */*
+  -   accept-encoding: gzip,deflate,br
+  -   Referer: https://www.skool.com/scaleup-academy/classroom/7cfb756c?md=d0c1a4a7a1f841d587f6b0b8342848a0
+  -   cookie: loom_anon_comment=cd76a50b97144bc6971f25d3f7c974a2; ajs_anonymous_id=%22cd76a50b97144bc6971f25d3f7c974a2%22
+  - ← 200 OK
+  -   content-type: video/MP2T
+  -   transfer-encoding: chunked
+  -   connection: keep-alive
+  -   x-powered-by: Express
+  -   access-control-allow-origin: *
+  -   accept-ranges: none
+  -   cache-control: max-age=172800, s-maxage=172800
+  -   date: Sun, 17 May 2026 17:25:38 GMT
+  -   x-cache: Miss from cloudfront
+  -   via: 1.1 3e07b77de077db959f12788b2ecb8914.cloudfront.net (CloudFront)
+  -   x-amz-cf-pop: LIM50-P4
+  -   alt-svc: h3=":443"; ma=86400
+  -   x-amz-cf-id: MO3hUb7HG3cSLtntdkGlNtBL1VwAwU7YKi8gB8ky77osDfV16wIF9Q==
+  -   referrer-policy: strict-origin-when-cross-origin
+  -   x-content-type-options: nosniff
+  -   strict-transport-security: max-age=31536000; includeSubDomains; preload
+  -   x-cdn: cloudfront
+  -   server-timing: cdn-upstream-layer;desc="REC",cdn-upstream-dns;dur=0,cdn-upstream-connect;dur=0,cdn-upstream-fbl;dur=528,cdn-cache-miss,cdn-pop;desc="LIM50-P4",cdn-rid;desc="MO3hUb7HG3cSLtntdkGlNtBL1VwAwU7YKi8gB8ky77osDfV16wIF9Q==",cdn-downstream-fbl;dur=708
+
+[33/55] Processing 8a944c51813d44169404e1ec94eb2d8d
+Downloaded 25/35 segments
+Downloaded 25/36 segments
+Saved outputs/8a944c51813d44169404e1ec94eb2d8d/output.mp4
+[34/55] Processing 746b8d4f45d84b0e82a0c9bc638a4750
+Downloaded 25/226 segments
+Downloaded 50/226 segments
+Downloaded 75/226 segments
+Downloaded 100/226 segments
+Downloaded 125/226 segments
+Downloaded 150/226 segments
+Downloaded 175/226 segments
+Downloaded 200/226 segments
+Downloaded 225/226 segments
+Downloaded 25/227 segments
+Downloaded 50/227 segments
+Downloaded 75/227 segments
+Downloaded 100/227 segments
+Downloaded 125/227 segments
+Downloaded 150/227 segments
+Downloaded 175/227 segments
+Downloaded 200/227 segments
+Downloaded 225/227 segments
+Saved outputs/746b8d4f45d84b0e82a0c9bc638a4750/output.mp4
+[35/55] Processing 7a8c2c575e634c5aa3a071284415e0cb
+Saved outputs/7a8c2c575e634c5aa3a071284415e0cb/output.mp4
+[36/55] Processing 51d61faf48fb439f84b88fc08136e75e
+Downloaded 25/227 segments
+Downloaded 50/227 segments
+Downloaded 75/227 segments
+Downloaded 100/227 segments
+Downloaded 125/227 segments
+Downloaded 150/227 segments
+Downloaded 175/227 segments
+Downloaded 200/227 segments
+Downloaded 225/227 segments
+Downloaded 25/228 segments
+Downloaded 50/228 segments
+Downloaded 75/228 segments
+Downloaded 100/228 segments
+Downloaded 125/228 segments
+Downloaded 150/228 segments
+Downloaded 175/228 segments
+Downloaded 200/228 segments
+Downloaded 225/228 segments
+Saved outputs/51d61faf48fb439f84b88fc08136e75e/output.mp4
+[37/55] Processing ebf81d0d7c654f43aa03549f8e84a3b7
+Downloaded 25/86 segments
+Downloaded 50/86 segments
+Downloaded 75/86 segments
+Downloaded 25/86 segments
+Downloaded 50/86 segments
+Downloaded 75/86 segments
+Saved outputs/ebf81d0d7c654f43aa03549f8e84a3b7/output.mp4
+[38/55] Processing 945be11fc89746b2b5168bfb9f5faf16
+Downloaded 25/73 segments
+Downloaded 50/73 segments
+Downloaded 25/73 segments
+Downloaded 50/73 segments
+Saved outputs/945be11fc89746b2b5168bfb9f5faf16/output.mp4
+[39/55] Processing 77c17a14546340058f2a82a1c59e9e7f
+Downloaded 25/37 segments
+Downloaded 25/38 segments
+Saved outputs/77c17a14546340058f2a82a1c59e9e7f/output.mp4
+[40/55] Processing dc83c218635c4517bf497dc760a62103
+Downloaded 25/204 segments
+Downloaded 50/204 segments
+Downloaded 75/204 segments
+Downloaded 100/204 segments
+Downloaded 125/204 segments
+Downloaded 150/204 segments
+Downloaded 175/204 segments
+Downloaded 200/204 segments
+Downloaded 25/204 segments
+Downloaded 50/204 segments
+Downloaded 75/204 segments
+Downloaded 100/204 segments
+Downloaded 125/204 segments
+Downloaded 150/204 segments
+Downloaded 175/204 segments
+Downloaded 200/204 segments
+Saved outputs/dc83c218635c4517bf497dc760a62103/output.mp4
+[41/55] Processing 9f66e007610c407ca45959b8bf4115bd
+Downloaded 25/189 segments
+Downloaded 50/189 segments
+Downloaded 75/189 segments
+Downloaded 100/189 segments
+Downloaded 125/189 segments
+Downloaded 150/189 segments
+Downloaded 175/189 segments
+Downloaded 25/189 segments
+Downloaded 50/189 segments
+Downloaded 75/189 segments
+Downloaded 100/189 segments
+Downloaded 125/189 segments
+Downloaded 150/189 segments
+Downloaded 175/189 segments
+Saved outputs/9f66e007610c407ca45959b8bf4115bd/output.mp4
+[42/55] Processing a02b694a897640f9bdda91eeb4fa51de
+Downloaded 25/168 segments
+Downloaded 50/168 segments
+Downloaded 75/168 segments
+Downloaded 100/168 segments
+Downloaded 125/168 segments
+Downloaded 150/168 segments
+Downloaded 25/168 segments
+Downloaded 50/168 segments
+Downloaded 75/168 segments
+Downloaded 100/168 segments
+Downloaded 125/168 segments
+Downloaded 150/168 segments
+Saved outputs/a02b694a897640f9bdda91eeb4fa51de/output.mp4
+[43/55] Processing 221fb7ff1e804be99c3dad50ed6dd5b9
+Downloaded 25/129 segments
+Downloaded 50/129 segments
+Downloaded 75/129 segments
+Downloaded 100/129 segments
+Downloaded 125/129 segments
+Downloaded 25/130 segments
+Downloaded 50/130 segments
+Downloaded 75/130 segments
+Downloaded 100/130 segments
+Downloaded 125/130 segments
+Saved outputs/221fb7ff1e804be99c3dad50ed6dd5b9/output.mp4
+[44/55] Processing ee68c261986b4287b33524a8678946f8
+Downloaded 25/1016 segments
+Downloaded 50/1016 segments
+Downloaded 75/1016 segments
+Downloaded 100/1016 segments
+Downloaded 125/1016 segments
+Downloaded 150/1016 segments
+Downloaded 175/1016 segments
+Downloaded 200/1016 segments
+Downloaded 225/1016 segments
+Downloaded 250/1016 segments
+Downloaded 275/1016 segments
+Downloaded 300/1016 segments
+Downloaded 325/1016 segments
+Downloaded 350/1016 segments
+Downloaded 375/1016 segments
+Downloaded 400/1016 segments
+Downloaded 425/1016 segments
+Downloaded 450/1016 segments
+Downloaded 475/1016 segments
+Downloaded 500/1016 segments
+Downloaded 525/1016 segments
+Downloaded 550/1016 segments
+Downloaded 575/1016 segments
+Downloaded 600/1016 segments
+Downloaded 625/1016 segments
+Downloaded 650/1016 segments
+Downloaded 675/1016 segments
+Downloaded 700/1016 segments
+Downloaded 725/1016 segments
+Downloaded 750/1016 segments
+Downloaded 775/1016 segments
+Downloaded 800/1016 segments
+Downloaded 825/1016 segments
+Downloaded 850/1016 segments
+Downloaded 875/1016 segments
+Downloaded 900/1016 segments
+Downloaded 925/1016 segments
+Downloaded 950/1016 segments
+Downloaded 975/1016 segments
+Downloaded 1000/1016 segments
+Downloaded 25/1424 segments
+Downloaded 50/1424 segments
+Downloaded 75/1424 segments
+Downloaded 100/1424 segments
+Downloaded 125/1424 segments
+Downloaded 150/1424 segments
+Downloaded 175/1424 segments
+Downloaded 200/1424 segments
+Downloaded 225/1424 segments
+Downloaded 250/1424 segments
+Downloaded 275/1424 segments
+Downloaded 300/1424 segments
+Downloaded 325/1424 segments
+Downloaded 350/1424 segments
+Downloaded 375/1424 segments
+Downloaded 400/1424 segments
+Downloaded 425/1424 segments
+Downloaded 450/1424 segments
+Downloaded 475/1424 segments
+Downloaded 500/1424 segments
+Downloaded 525/1424 segments
+Downloaded 550/1424 segments
+Downloaded 575/1424 segments
+Downloaded 600/1424 segments
+Downloaded 625/1424 segments
+Downloaded 650/1424 segments
+Downloaded 675/1424 segments
+Downloaded 700/1424 segments
+Downloaded 725/1424 segments
+Downloaded 750/1424 segments
+Downloaded 775/1424 segments
+Downloaded 800/1424 segments
+Downloaded 825/1424 segments
+Downloaded 850/1424 segments
+Downloaded 875/1424 segments
+Downloaded 900/1424 segments
+Downloaded 925/1424 segments
+Downloaded 950/1424 segments
+Downloaded 975/1424 segments
+Downloaded 1000/1424 segments
+Downloaded 1025/1424 segments
+Downloaded 1050/1424 segments
+Downloaded 1075/1424 segments
+Downloaded 1100/1424 segments
+Downloaded 1125/1424 segments
+Downloaded 1150/1424 segments
+Downloaded 1175/1424 segments
+Downloaded 1200/1424 segments
+Downloaded 1225/1424 segments
+Downloaded 1250/1424 segments
+Downloaded 1275/1424 segments
+Downloaded 1300/1424 segments
+Downloaded 1325/1424 segments
+Downloaded 1350/1424 segments
+Downloaded 1375/1424 segments
+Downloaded 1400/1424 segments
+Saved outputs/ee68c261986b4287b33524a8678946f8/output.mp4
+[45/55] Processing d132c8cad9404500b1321d28d3dc7cae
+Downloaded 25/1016 segments
+Downloaded 50/1016 segments
+Downloaded 75/1016 segments
+Downloaded 100/1016 segments
+Downloaded 125/1016 segments
+Downloaded 150/1016 segments
+Downloaded 175/1016 segments
+Downloaded 200/1016 segments
+Downloaded 225/1016 segments
+Downloaded 250/1016 segments
+Downloaded 275/1016 segments
+Downloaded 300/1016 segments
+Downloaded 325/1016 segments
+Downloaded 350/1016 segments
+Downloaded 375/1016 segments
+Downloaded 400/1016 segments
+Downloaded 425/1016 segments
+Downloaded 450/1016 segments
+Downloaded 475/1016 segments
+Downloaded 500/1016 segments
+Downloaded 525/1016 segments
+Downloaded 550/1016 segments
+Downloaded 575/1016 segments
+Downloaded 600/1016 segments
+Downloaded 625/1016 segments
+Downloaded 650/1016 segments
+Downloaded 675/1016 segments
+Downloaded 700/1016 segments
+Downloaded 725/1016 segments
+Downloaded 750/1016 segments
+Downloaded 775/1016 segments
+Downloaded 800/1016 segments
+Downloaded 825/1016 segments
+Downloaded 850/1016 segments
+Downloaded 875/1016 segments
+Downloaded 900/1016 segments
+Downloaded 925/1016 segments
+Downloaded 950/1016 segments
+Downloaded 975/1016 segments
+Downloaded 1000/1016 segments
+Downloaded 25/1424 segments
+Downloaded 50/1424 segments
+Downloaded 75/1424 segments
+Downloaded 100/1424 segments
+Downloaded 125/1424 segments
+Downloaded 150/1424 segments
+Downloaded 175/1424 segments
+Downloaded 200/1424 segments
+Downloaded 225/1424 segments
+Downloaded 250/1424 segments
+Downloaded 275/1424 segments
+Downloaded 300/1424 segments
+Downloaded 325/1424 segments
+Downloaded 350/1424 segments
+Downloaded 375/1424 segments
+Downloaded 400/1424 segments
+Downloaded 425/1424 segments
+Downloaded 450/1424 segments
+Downloaded 475/1424 segments
+Downloaded 500/1424 segments
+Downloaded 525/1424 segments
+Downloaded 550/1424 segments
+Downloaded 575/1424 segments
+Downloaded 600/1424 segments
+Downloaded 625/1424 segments
+Downloaded 650/1424 segments
+Downloaded 675/1424 segments
+Downloaded 700/1424 segments
+Downloaded 725/1424 segments
+Downloaded 750/1424 segments
+Downloaded 775/1424 segments
+Downloaded 800/1424 segments
+Downloaded 825/1424 segments
+Downloaded 850/1424 segments
+Downloaded 875/1424 segments
+Downloaded 900/1424 segments
+Downloaded 925/1424 segments
+Downloaded 950/1424 segments
+Downloaded 975/1424 segments
+Downloaded 1000/1424 segments
+Downloaded 1025/1424 segments
+Downloaded 1050/1424 segments
+Downloaded 1075/1424 segments
+Downloaded 1100/1424 segments
+Downloaded 1125/1424 segments
+Downloaded 1150/1424 segments
+Downloaded 1175/1424 segments
+Downloaded 1200/1424 segments
+Downloaded 1225/1424 segments
+Downloaded 1250/1424 segments
+Downloaded 1275/1424 segments
+Downloaded 1300/1424 segments
+Downloaded 1325/1424 segments
+Downloaded 1350/1424 segments
+Downloaded 1375/1424 segments
+Downloaded 1400/1424 segments
+Saved outputs/d132c8cad9404500b1321d28d3dc7cae/output.mp4
+[46/55] Processing cebf3a50b32043df9aef646635f7abf4
+Downloaded 25/1004 segments
+Downloaded 50/1004 segments
+Downloaded 75/1004 segments
+Downloaded 100/1004 segments
+Downloaded 125/1004 segments
+Downloaded 150/1004 segments
+Downloaded 175/1004 segments
+Downloaded 200/1004 segments
+Downloaded 225/1004 segments
+Downloaded 250/1004 segments
+Downloaded 275/1004 segments
+Downloaded 300/1004 segments
+Downloaded 325/1004 segments
+Downloaded 350/1004 segments
+Downloaded 375/1004 segments
+Downloaded 400/1004 segments
+Downloaded 425/1004 segments
+Downloaded 450/1004 segments
+Downloaded 475/1004 segments
+Downloaded 500/1004 segments
+Downloaded 525/1004 segments
+Downloaded 550/1004 segments
+Downloaded 575/1004 segments
+Downloaded 600/1004 segments
+Downloaded 625/1004 segments
+Downloaded 650/1004 segments
+Downloaded 675/1004 segments
+Downloaded 700/1004 segments
+Downloaded 725/1004 segments
+Downloaded 750/1004 segments
+Downloaded 775/1004 segments
+Downloaded 800/1004 segments
+Downloaded 825/1004 segments
+Downloaded 850/1004 segments
+Downloaded 875/1004 segments
+Downloaded 900/1004 segments
+Downloaded 925/1004 segments
+Downloaded 950/1004 segments
+Downloaded 975/1004 segments
+Downloaded 1000/1004 segments
+Downloaded 25/1087 segments
+Downloaded 50/1087 segments
+Downloaded 75/1087 segments
+Downloaded 100/1087 segments
+Downloaded 125/1087 segments
+Downloaded 150/1087 segments
+Downloaded 175/1087 segments
+Downloaded 200/1087 segments
+Downloaded 225/1087 segments
+Downloaded 250/1087 segments
+Downloaded 275/1087 segments
+Downloaded 300/1087 segments
+Downloaded 325/1087 segments
+Downloaded 350/1087 segments
+Downloaded 375/1087 segments
+Downloaded 400/1087 segments
+Downloaded 425/1087 segments
+Downloaded 450/1087 segments
+Downloaded 475/1087 segments
+Downloaded 500/1087 segments
+Downloaded 525/1087 segments
+Downloaded 550/1087 segments
+Downloaded 575/1087 segments
+Downloaded 600/1087 segments
+Downloaded 625/1087 segments
+Downloaded 650/1087 segments
+Downloaded 675/1087 segments
+Downloaded 700/1087 segments
+Downloaded 725/1087 segments
+Downloaded 750/1087 segments
+Downloaded 775/1087 segments
+Downloaded 800/1087 segments
+Downloaded 825/1087 segments
+Downloaded 850/1087 segments
+Downloaded 875/1087 segments
+Downloaded 900/1087 segments
+Downloaded 925/1087 segments
+Downloaded 950/1087 segments
+Downloaded 975/1087 segments
+Downloaded 1000/1087 segments
+Downloaded 1025/1087 segments
+Downloaded 1050/1087 segments
+Downloaded 1075/1087 segments
+Saved outputs/cebf3a50b32043df9aef646635f7abf4/output.mp4
+[47/55] Processing a4cd5922b7e945d990094e5cb730eca9
+Downloaded 25/987 segments
+Downloaded 50/987 segments
+Downloaded 75/987 segments
+Downloaded 100/987 segments
+Downloaded 125/987 segments
+Downloaded 150/987 segments
+Downloaded 175/987 segments
+Downloaded 200/987 segments
+Downloaded 225/987 segments
+Downloaded 250/987 segments
+Downloaded 275/987 segments
+Downloaded 300/987 segments
+Downloaded 325/987 segments
+Downloaded 350/987 segments
+Downloaded 375/987 segments
+Downloaded 400/987 segments
+Downloaded 425/987 segments
+Downloaded 450/987 segments
+Downloaded 475/987 segments
+Downloaded 500/987 segments
+Downloaded 525/987 segments
+Downloaded 550/987 segments
+Downloaded 575/987 segments
+Downloaded 600/987 segments
+Downloaded 625/987 segments
+Downloaded 650/987 segments
+Downloaded 675/987 segments
+Downloaded 700/987 segments
+Downloaded 725/987 segments
+Downloaded 750/987 segments
+Downloaded 775/987 segments
+Downloaded 800/987 segments
+Downloaded 825/987 segments
+Downloaded 850/987 segments
+Downloaded 875/987 segments
+Downloaded 900/987 segments
+Downloaded 925/987 segments
+Downloaded 950/987 segments
+Downloaded 975/987 segments
+Downloaded 25/987 segments
+Downloaded 50/987 segments
+Downloaded 75/987 segments
+Downloaded 100/987 segments
+Downloaded 125/987 segments
+Downloaded 150/987 segments
+Downloaded 175/987 segments
+Downloaded 200/987 segments
+Downloaded 225/987 segments
+Downloaded 250/987 segments
+Downloaded 275/987 segments
+Downloaded 300/987 segments
+Downloaded 325/987 segments
+Downloaded 350/987 segments
+Downloaded 375/987 segments
+Downloaded 400/987 segments
+Downloaded 425/987 segments
+Downloaded 450/987 segments
+Downloaded 475/987 segments
+Downloaded 500/987 segments
+Downloaded 525/987 segments
+Downloaded 550/987 segments
+Downloaded 575/987 segments
+Downloaded 600/987 segments
+Downloaded 625/987 segments
+Downloaded 650/987 segments
+Downloaded 675/987 segments
+Downloaded 700/987 segments
+Downloaded 725/987 segments
+Downloaded 750/987 segments
+Downloaded 775/987 segments
+Downloaded 800/987 segments
+Downloaded 825/987 segments
+Downloaded 850/987 segments
+Downloaded 875/987 segments
+Downloaded 900/987 segments
+Downloaded 925/987 segments
+Downloaded 950/987 segments
+Downloaded 975/987 segments
+Saved outputs/a4cd5922b7e945d990094e5cb730eca9/output.mp4
+[48/55] Processing 8a1e3c7a2f6c4984abb85988d8812f74
+Downloaded 25/1001 segments
+Downloaded 50/1001 segments
+Downloaded 75/1001 segments
+Downloaded 100/1001 segments
+Downloaded 125/1001 segments
+Downloaded 150/1001 segments
+Downloaded 175/1001 segments
+Downloaded 200/1001 segments
+Downloaded 225/1001 segments
+Downloaded 250/1001 segments
+Downloaded 275/1001 segments
+Downloaded 300/1001 segments
+Downloaded 325/1001 segments
+Downloaded 350/1001 segments
+Downloaded 375/1001 segments
+Downloaded 400/1001 segments
+Downloaded 425/1001 segments
+Downloaded 450/1001 segments
+Downloaded 475/1001 segments
+Downloaded 500/1001 segments
+Downloaded 525/1001 segments
+Downloaded 550/1001 segments
+Downloaded 575/1001 segments
+Downloaded 600/1001 segments
+Downloaded 625/1001 segments
+Downloaded 650/1001 segments
+Downloaded 675/1001 segments
+Downloaded 700/1001 segments
+Downloaded 725/1001 segments
+Downloaded 750/1001 segments
+Downloaded 775/1001 segments
+Downloaded 800/1001 segments
+Downloaded 825/1001 segments
+Downloaded 850/1001 segments
+Downloaded 875/1001 segments
+Downloaded 900/1001 segments
+Downloaded 925/1001 segments
+Downloaded 950/1001 segments
+Downloaded 975/1001 segments
+Downloaded 1000/1001 segments
+Downloaded 25/1075 segments
+Downloaded 50/1075 segments
+Downloaded 75/1075 segments
+Downloaded 100/1075 segments
+Downloaded 125/1075 segments
+Downloaded 150/1075 segments
+Downloaded 175/1075 segments
+Downloaded 200/1075 segments
+Downloaded 225/1075 segments
+Downloaded 250/1075 segments
+Downloaded 275/1075 segments
+Downloaded 300/1075 segments
+Downloaded 325/1075 segments
+Downloaded 350/1075 segments
+Downloaded 375/1075 segments
+Downloaded 400/1075 segments
+Downloaded 425/1075 segments
+Downloaded 450/1075 segments
+Downloaded 475/1075 segments
+Downloaded 500/1075 segments
+Downloaded 525/1075 segments
+Downloaded 550/1075 segments
+Downloaded 575/1075 segments
+Downloaded 600/1075 segments
+Downloaded 625/1075 segments
+Downloaded 650/1075 segments
+Downloaded 675/1075 segments
+Downloaded 700/1075 segments
+Downloaded 725/1075 segments
+Downloaded 750/1075 segments
+Downloaded 775/1075 segments
+Downloaded 800/1075 segments
+Downloaded 825/1075 segments
+Downloaded 850/1075 segments
+Downloaded 875/1075 segments
+Downloaded 900/1075 segments
+Downloaded 925/1075 segments
+Downloaded 950/1075 segments
+Downloaded 975/1075 segments
+Downloaded 1000/1075 segments
+Downloaded 1025/1075 segments
+Downloaded 1050/1075 segments
+Downloaded 1075/1075 segments
+Saved outputs/8a1e3c7a2f6c4984abb85988d8812f74/output.mp4
+[49/55] Processing 2603fa31c2824c95a2dc7b1176ab7a30
+Downloaded 25/1117 segments
+Downloaded 50/1117 segments
+Downloaded 75/1117 segments
+Downloaded 100/1117 segments
+Downloaded 125/1117 segments
+Downloaded 150/1117 segments
+Downloaded 175/1117 segments
+Downloaded 200/1117 segments
+Downloaded 225/1117 segments
+Downloaded 250/1117 segments
+Downloaded 275/1117 segments
+Downloaded 300/1117 segments
+Downloaded 325/1117 segments
+Downloaded 350/1117 segments
+Downloaded 375/1117 segments
+Downloaded 400/1117 segments
+Failed 2603fa31c2824c95a2dc7b1176ab7a30: APIRequestContext.get: read ETIMEDOUT
+Call log:
+→ GET https://luna.loom.com/id/6cadca8244414307ac9e559b201094c9/rev/85f5fb2458ca011f8e42c2d13959347c3285fe10d0b82d564e3dbe86c207c0da7/resource/hls/6cadca8244414307ac9e559b201094c9-video-424.ts?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9sdW5hLmxvb20uY29tL2lkLzZjYWRjYTgyNDQ0MTQzMDdhYzllNTU5YjIwMTA5NGM5L3Jldi84NWY1ZmIyNDU4Y2EwMTFmOGU0MmMyZDEzOTU5MzQ3YzMyODVmZTEwZDBiODJkNTY0ZTNkYmU4NmMyMDdjMGRhNy9yZXNvdXJjZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzc5MTM3ODQ2fX19XX0_&Signature=XKnqbAZv1bCWt8QCpmUxTuYQRcMCsw-Ey7P-cdpS8WZsucL3%7E22Ey3gR89%7EMV54SBh%7E0G6iNKfPzyxe4maVs81eXg7dPe7GHICfU3TacnWkyQeHcv6XOAPB0IQZEeKFnmNiY4FEAhji0uzBL9eq8EO3Mg%7EbU8JqiWfe53azg2VXMtw3PZAkQ8rC-i8EEeToJFbUv-A63WVbGC83qd-YnTkTU2xcAQXphdjIxTuv0PWcuTSYxk3di5rv8l-dVbPvVMztCNQCPyTJiwROCSxsUCt9oOwX14vKvcnPfFKhvNCSCAdYp-0hSwJaWUcclL5nMQX3PNW-wcETmEttlMynizw__&Key-Pair-Id=APKAJQIC5BGSW7XXK7FQ
+  -   user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+  -   accept: */*
+  -   accept-encoding: gzip,deflate,br
+  -   Referer: https://www.skool.com/scaleup-academy/classroom/de4383ad?md=2603fa31c2824c95a2dc7b1176ab7a30
+  -   cookie: loom_anon_comment=cd76a50b97144bc6971f25d3f7c974a2; ajs_anonymous_id=%22cd76a50b97144bc6971f25d3f7c974a2%22
+
+[50/55] Processing 1aff07bdf7c0482bb57a76018d0a8305
+Failed 1aff07bdf7c0482bb57a76018d0a8305: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.skool.com/scaleup-academy/classroom/de4383ad?md=1aff07bdf7c0482bb57a76018d0a8305
+Call log:
+navigating to "https://www.skool.com/scaleup-academy/classroom/de4383ad?md=1aff07bdf7c0482bb57a76018d0a8305", waiting until "load"
+
+[51/55] Processing 640606e524694ebe8c14b50029169d1e
+Failed 640606e524694ebe8c14b50029169d1e: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.skool.com/scaleup-academy/classroom/de4383ad?md=640606e524694ebe8c14b50029169d1e
+Call log:
+navigating to "https://www.skool.com/scaleup-academy/classroom/de4383ad?md=640606e524694ebe8c14b50029169d1e", waiting until "load"
+
+[52/55] Processing 08c203f102344a6ba0be6e481f0d14c8
+Failed 08c203f102344a6ba0be6e481f0d14c8: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.skool.com/scaleup-academy/classroom/de4383ad?md=08c203f102344a6ba0be6e481f0d14c8
+Call log:
+navigating to "https://www.skool.com/scaleup-academy/classroom/de4383ad?md=08c203f102344a6ba0be6e481f0d14c8", waiting until "load"
+
+[53/55] Processing 37f888b9d8054a5ebd1555993b290a9c
+Failed 37f888b9d8054a5ebd1555993b290a9c: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.skool.com/scaleup-academy/classroom/de4383ad?md=37f888b9d8054a5ebd1555993b290a9c
+Call log:
+navigating to "https://www.skool.com/scaleup-academy/classroom/de4383ad?md=37f888b9d8054a5ebd1555993b290a9c", waiting until "load"
+
+[54/55] Processing 8d8052c090914be0a501d37acef140b1
+Failed 8d8052c090914be0a501d37acef140b1: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.skool.com/scaleup-academy/classroom/de4383ad?md=8d8052c090914be0a501d37acef140b1
+Call log:
+navigating to "https://www.skool.com/scaleup-academy/classroom/de4383ad?md=8d8052c090914be0a501d37acef140b1", waiting until "load"
+
+[55/55] Processing d1cd53f2b6f74b069d902a0851e05451
+Failed d1cd53f2b6f74b069d902a0851e05451: Page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.skool.com/scaleup-academy/classroom/de4383ad?md=d1cd53f2b6f74b069d902a0851e05451
+Call log:
+navigating to "https://www.skool.com/scaleup-academy/classroom/de4383ad?md=d1cd53f2b6f74b069d902a0851e05451", waiting until "load"
+
+(venv) ~/Projects/ScaleUpAcademyScraperV02
+▶ python3 scripts/download_lesson_hls.py --urls urls.txt --cookies cookies.txt --out-root outputs --log-dir logs --cleanup --continue-on-error --delay-on-error 7 --skip-existing
+[1/55] Skipping 75582fe4166945a58e76341ba024978b (output.mp4 exists)
+[2/55] Skipping daef9c6bf5454e258cf01123a69c9294 (output.mp4 exists)
+[3/55] Skipping af38d7bbcd84442ebe351d5b1029b78e (output.mp4 exists)
+[4/55] Skipping 76a2d1e258b440e282a36aa02ff031d8 (output.mp4 exists)
+[5/55] Skipping dc936462a0714896882887d88e8d37d1 (output.mp4 exists)
+[6/55] Processing b1b41691d46e4984a61d23da8f092880
+Downloaded 25/454 segments
+Downloaded 50/454 segments
+Downloaded 75/454 segments
+Downloaded 100/454 segments
+Downloaded 125/454 segments
+Downloaded 150/454 segments
+Downloaded 175/454 segments
+Downloaded 200/454 segments
+Downloaded 225/454 segments
+Downloaded 250/454 segments
+Downloaded 275/454 segments
+Downloaded 300/454 segments
+Downloaded 325/454 segments
+Downloaded 350/454 segments
+Downloaded 375/454 segments
+Downloaded 400/454 segments
+Downloaded 425/454 segments
+Downloaded 450/454 segments
+Downloaded 25/454 segments
+Downloaded 50/454 segments
+Downloaded 75/454 segments
+Downloaded 100/454 segments
+Downloaded 125/454 segments
+Downloaded 150/454 segments
+Downloaded 175/454 segments
+Downloaded 200/454 segments
+Downloaded 225/454 segments
+Downloaded 250/454 segments
+Downloaded 275/454 segments
+Downloaded 300/454 segments
+Downloaded 325/454 segments
+Downloaded 350/454 segments
+Downloaded 375/454 segments
+Downloaded 400/454 segments
+Downloaded 425/454 segments
+Downloaded 450/454 segments
+Saved outputs/b1b41691d46e4984a61d23da8f092880/output.mp4
+[7/55] Processing 413e43103b564179be3b34d1f9746460
+Downloaded 25/93 segments
+Downloaded 50/93 segments
+Downloaded 75/93 segments
+Downloaded 25/93 segments
+Downloaded 50/93 segments
+Downloaded 75/93 segments
+Saved outputs/413e43103b564179be3b34d1f9746460/output.mp4
+[8/55] Processing 653abcc868e144e6b7816129617c32e9
+Downloaded 25/115 segments
+Downloaded 50/115 segments
+Downloaded 75/115 segments
+Downloaded 100/115 segments
+Downloaded 25/115 segments
+Downloaded 50/115 segments
+Downloaded 75/115 segments
+Downloaded 100/115 segments
+Saved outputs/653abcc868e144e6b7816129617c32e9/output.mp4
+[9/55] Skipping 803ae13062eb48a8b966eca419e556ee (output.mp4 exists)
+[10/55] Skipping 653afde642314a8588603c7402891be8 (output.mp4 exists)
+[11/55] Skipping b3ebab5c104e4e21bf1924f0383f9f28 (output.mp4 exists)
+[12/55] Skipping 0c838d8a7e584408bf2736738c83a044 (output.mp4 exists)
+[13/55] Skipping 202c6ddc5da94758a786c846c7c04ee0 (output.mp4 exists)
+[14/55] Skipping 1ac4488fc2484003bd293a4cf3d50002 (output.mp4 exists)
+[15/55] Skipping ad6f5f93da324ef7a5e4fc22ae3ae0df (output.mp4 exists)
+[16/55] Skipping 85a62fd1112e4ec6ab0076c04e86512e (output.mp4 exists)
+[17/55] Skipping a1f25b22b8d24c889243674443336f9d (output.mp4 exists)
+[18/55] Skipping e99e858eea59430eb71c9dad0410ded2 (output.mp4 exists)
+[19/55] Skipping bae3011b50af42f9a6529873e78d3051 (output.mp4 exists)
+[20/55] Skipping edad05e2bf1644ed9323aec2753bf541 (output.mp4 exists)
+[21/55] Skipping 8246798e4bf945f7ab9a31301d0dc4df (output.mp4 exists)
+[22/55] Skipping fdc280a222a341d19e731a735b039320 (output.mp4 exists)
+[23/55] Skipping 4713ec4eaee744b6857f1d5a104b3e9c (output.mp4 exists)
+[24/55] Skipping b3023a1b398c4db2b4df2b4d1cfc60f0 (output.mp4 exists)
+[25/55] Skipping 1b3dd0f6519f4cdd8f4c6b9375ce2a60 (output.mp4 exists)
+[26/55] Processing 458b749d427c47f1bb33a8f3b65d3373
+Downloaded 25/203 segments
+Downloaded 50/203 segments
+Downloaded 75/203 segments
+Downloaded 100/203 segments
+Downloaded 125/203 segments
+Downloaded 150/203 segments
+Downloaded 175/203 segments
+Downloaded 200/203 segments
+Downloaded 25/204 segments
+Downloaded 50/204 segments
+Downloaded 75/204 segments
+Downloaded 100/204 segments
+Downloaded 125/204 segments
+Downloaded 150/204 segments
+Downloaded 175/204 segments
+Downloaded 200/204 segments
+Saved outputs/458b749d427c47f1bb33a8f3b65d3373/output.mp4
+[27/55] Processing 6e33539b77974feb89b469029c4d9bac
+Downloaded 25/129 segments
+Downloaded 50/129 segments
+Downloaded 75/129 segments
+Downloaded 100/129 segments
+Downloaded 125/129 segments
+Downloaded 25/138 segments
+Downloaded 50/138 segments
+Downloaded 75/138 segments
+Downloaded 100/138 segments
+Downloaded 125/138 segments
+Saved outputs/6e33539b77974feb89b469029c4d9bac/output.mp4
+[28/55] Skipping a297b99d57e942f0a85a0cf195053af0 (output.mp4 exists)
+[29/55] Processing e28ed56d12314b26bbd1cd5ed5acf93a
+Downloaded 25/101 segments
+Downloaded 50/101 segments
+Downloaded 75/101 segments
+Downloaded 100/101 segments
+Downloaded 25/101 segments
+Downloaded 50/101 segments
+Downloaded 75/101 segments
+Downloaded 100/101 segments
+Saved outputs/e28ed56d12314b26bbd1cd5ed5acf93a/output.mp4
+[30/55] Skipping 8e4f0226103e4d87a428f2038867b910 (output.mp4 exists)
+[31/55] Processing 49ee86dc898e4c0a958d0396eacc04c2
+Downloaded 25/163 segments
+Downloaded 50/163 segments
+Downloaded 75/163 segments
+Downloaded 100/163 segments
+Downloaded 125/163 segments
+Downloaded 150/163 segments
+Downloaded 25/163 segments
+Downloaded 50/163 segments
+Downloaded 75/163 segments
+Downloaded 100/163 segments
+Downloaded 125/163 segments
+Downloaded 150/163 segments
+Saved outputs/49ee86dc898e4c0a958d0396eacc04c2/output.mp4
+[32/55] Processing d0c1a4a7a1f841d587f6b0b8342848a0
+Downloaded 25/359 segments
+Downloaded 50/359 segments
+Downloaded 75/359 segments
+Downloaded 100/359 segments
+Downloaded 125/359 segments
+Downloaded 150/359 segments
+Downloaded 175/359 segments
+Downloaded 200/359 segments
+Downloaded 225/359 segments
+Downloaded 250/359 segments
+Downloaded 275/359 segments
+Downloaded 300/359 segments
+Downloaded 325/359 segments
+Downloaded 350/359 segments
+Downloaded 25/361 segments
+Downloaded 50/361 segments
+Downloaded 75/361 segments
+Downloaded 100/361 segments
+Downloaded 125/361 segments
+Downloaded 150/361 segments
+Downloaded 175/361 segments
+Downloaded 200/361 segments
+Downloaded 225/361 segments
+Downloaded 250/361 segments
+Downloaded 275/361 segments
+Downloaded 300/361 segments
+Downloaded 325/361 segments
+Downloaded 350/361 segments
+Saved outputs/d0c1a4a7a1f841d587f6b0b8342848a0/output.mp4
+[33/55] Skipping 8a944c51813d44169404e1ec94eb2d8d (output.mp4 exists)
+[34/55] Skipping 746b8d4f45d84b0e82a0c9bc638a4750 (output.mp4 exists)
+[35/55] Skipping 7a8c2c575e634c5aa3a071284415e0cb (output.mp4 exists)
+[36/55] Skipping 51d61faf48fb439f84b88fc08136e75e (output.mp4 exists)
+[37/55] Skipping ebf81d0d7c654f43aa03549f8e84a3b7 (output.mp4 exists)
+[38/55] Skipping 945be11fc89746b2b5168bfb9f5faf16 (output.mp4 exists)
+[39/55] Skipping 77c17a14546340058f2a82a1c59e9e7f (output.mp4 exists)
+[40/55] Skipping dc83c218635c4517bf497dc760a62103 (output.mp4 exists)
+[41/55] Skipping 9f66e007610c407ca45959b8bf4115bd (output.mp4 exists)
+[42/55] Skipping a02b694a897640f9bdda91eeb4fa51de (output.mp4 exists)
+[43/55] Skipping 221fb7ff1e804be99c3dad50ed6dd5b9 (output.mp4 exists)
+[44/55] Skipping ee68c261986b4287b33524a8678946f8 (output.mp4 exists)
+[45/55] Skipping d132c8cad9404500b1321d28d3dc7cae (output.mp4 exists)
+[46/55] Skipping cebf3a50b32043df9aef646635f7abf4 (output.mp4 exists)
+[47/55] Skipping a4cd5922b7e945d990094e5cb730eca9 (output.mp4 exists)
+[48/55] Skipping 8a1e3c7a2f6c4984abb85988d8812f74 (output.mp4 exists)
+[49/55] Processing 2603fa31c2824c95a2dc7b1176ab7a30
+Downloaded 25/1117 segments
+Downloaded 50/1117 segments
+Downloaded 75/1117 segments
+Downloaded 100/1117 segments
+Downloaded 125/1117 segments
+Downloaded 150/1117 segments
+Downloaded 175/1117 segments
+Downloaded 200/1117 segments
+Downloaded 225/1117 segments
+Downloaded 250/1117 segments
+Downloaded 275/1117 segments
+Downloaded 300/1117 segments
+Downloaded 325/1117 segments
+Downloaded 350/1117 segments
+Downloaded 375/1117 segments
+Downloaded 400/1117 segments
+Downloaded 425/1117 segments
+Downloaded 450/1117 segments
+Downloaded 475/1117 segments
+Downloaded 500/1117 segments
+Downloaded 525/1117 segments
+Downloaded 550/1117 segments
+Downloaded 575/1117 segments
+Downloaded 600/1117 segments
+Downloaded 625/1117 segments
+Downloaded 650/1117 segments
+Downloaded 675/1117 segments
+Downloaded 700/1117 segments
+Downloaded 725/1117 segments
+Downloaded 750/1117 segments
+Downloaded 775/1117 segments
+Downloaded 800/1117 segments
+Downloaded 825/1117 segments
+Downloaded 850/1117 segments
+Downloaded 875/1117 segments
+Downloaded 900/1117 segments
+Downloaded 925/1117 segments
+Downloaded 950/1117 segments
+Downloaded 975/1117 segments
+Downloaded 1000/1117 segments
+Downloaded 1025/1117 segments
+Downloaded 1050/1117 segments
+Downloaded 1075/1117 segments
+Downloaded 1100/1117 segments
+Downloaded 25/1212 segments
+Downloaded 50/1212 segments
+Downloaded 75/1212 segments
+Downloaded 100/1212 segments
+Downloaded 125/1212 segments
+Downloaded 150/1212 segments
+Downloaded 175/1212 segments
+Downloaded 200/1212 segments
+Downloaded 225/1212 segments
+Downloaded 250/1212 segments
+Downloaded 275/1212 segments
+Downloaded 300/1212 segments
+Downloaded 325/1212 segments
+Downloaded 350/1212 segments
+Downloaded 375/1212 segments
+Downloaded 400/1212 segments
+Downloaded 425/1212 segments
+Downloaded 450/1212 segments
+Downloaded 475/1212 segments
+Downloaded 500/1212 segments
+Downloaded 525/1212 segments
+Downloaded 550/1212 segments
+Downloaded 575/1212 segments
+Downloaded 600/1212 segments
+Downloaded 625/1212 segments
+Downloaded 650/1212 segments
+Downloaded 675/1212 segments
+Downloaded 700/1212 segments
+Downloaded 725/1212 segments
+Downloaded 750/1212 segments
+Downloaded 775/1212 segments
+Downloaded 800/1212 segments
+Downloaded 825/1212 segments
+Downloaded 850/1212 segments
+Downloaded 875/1212 segments
+Downloaded 900/1212 segments
+Downloaded 925/1212 segments
+Downloaded 950/1212 segments
+Downloaded 975/1212 segments
+Downloaded 1000/1212 segments
+Downloaded 1025/1212 segments
+Downloaded 1050/1212 segments
+Downloaded 1075/1212 segments
+Downloaded 1100/1212 segments
+Downloaded 1125/1212 segments
+Downloaded 1150/1212 segments
+Downloaded 1175/1212 segments
+Downloaded 1200/1212 segments
+Saved outputs/2603fa31c2824c95a2dc7b1176ab7a30/output.mp4
+[50/55] Processing 1aff07bdf7c0482bb57a76018d0a8305
+Downloaded 25/137 segments
+Downloaded 50/137 segments
+Downloaded 75/137 segments
+Downloaded 100/137 segments
+Downloaded 125/137 segments
+Downloaded 25/138 segments
+Downloaded 50/138 segments
+Downloaded 75/138 segments
+Downloaded 100/138 segments
+Downloaded 125/138 segments
+Saved outputs/1aff07bdf7c0482bb57a76018d0a8305/output.mp4
+[51/55] Processing 640606e524694ebe8c14b50029169d1e
+Downloaded 25/199 segments
+Downloaded 50/199 segments
+Downloaded 75/199 segments
+Downloaded 100/199 segments
+Downloaded 125/199 segments
+Downloaded 150/199 segments
+Downloaded 175/199 segments
+Downloaded 25/205 segments
+Downloaded 50/205 segments
+Downloaded 75/205 segments
+Downloaded 100/205 segments
+Downloaded 125/205 segments
+Downloaded 150/205 segments
+Downloaded 175/205 segments
+Downloaded 200/205 segments
+Saved outputs/640606e524694ebe8c14b50029169d1e/output.mp4
+[52/55] Processing 08c203f102344a6ba0be6e481f0d14c8
+Downloaded 25/1305 segments
+Downloaded 50/1305 segments
+Downloaded 75/1305 segments
+Downloaded 100/1305 segments
+Downloaded 125/1305 segments
+Downloaded 150/1305 segments
+Downloaded 175/1305 segments
+Downloaded 200/1305 segments
+Downloaded 225/1305 segments
+Downloaded 250/1305 segments
+Downloaded 275/1305 segments
+Downloaded 300/1305 segments
+Downloaded 325/1305 segments
+Downloaded 350/1305 segments
+Downloaded 375/1305 segments
+Downloaded 400/1305 segments
+Downloaded 425/1305 segments
+Downloaded 450/1305 segments
+Downloaded 475/1305 segments
+Downloaded 500/1305 segments
+Downloaded 525/1305 segments
+Downloaded 550/1305 segments
+Downloaded 575/1305 segments
+Downloaded 600/1305 segments
+Downloaded 625/1305 segments
+Downloaded 650/1305 segments
+Downloaded 675/1305 segments
+Downloaded 700/1305 segments
+Downloaded 725/1305 segments
+Downloaded 750/1305 segments
+Downloaded 775/1305 segments
+Downloaded 800/1305 segments
+Downloaded 825/1305 segments
+Downloaded 850/1305 segments
+Downloaded 875/1305 segments
+Downloaded 900/1305 segments
+Downloaded 925/1305 segments
+Downloaded 950/1305 segments
+Downloaded 975/1305 segments
+Downloaded 1000/1305 segments
+Downloaded 1025/1305 segments
+Downloaded 1050/1305 segments
+Downloaded 1075/1305 segments
+Downloaded 1100/1305 segments
+Downloaded 1125/1305 segments
+Downloaded 1150/1305 segments
+Downloaded 1175/1305 segments
+Downloaded 1200/1305 segments
+Downloaded 1225/1305 segments
+Downloaded 1250/1305 segments
+Downloaded 1275/1305 segments
+Downloaded 1300/1305 segments
+Downloaded 25/1319 segments
+Downloaded 50/1319 segments
+Downloaded 75/1319 segments
+Downloaded 100/1319 segments
+Downloaded 125/1319 segments
+Downloaded 150/1319 segments
+Downloaded 175/1319 segments
+Downloaded 200/1319 segments
+Downloaded 225/1319 segments
+Downloaded 250/1319 segments
+Downloaded 275/1319 segments
+Downloaded 300/1319 segments
+Downloaded 325/1319 segments
+Downloaded 350/1319 segments
+Downloaded 375/1319 segments
+Downloaded 400/1319 segments
+Downloaded 425/1319 segments
+Downloaded 450/1319 segments
+Downloaded 475/1319 segments
+Downloaded 500/1319 segments
+Downloaded 525/1319 segments
+Downloaded 550/1319 segments
+Downloaded 575/1319 segments
+Downloaded 600/1319 segments
+Downloaded 625/1319 segments
+Downloaded 650/1319 segments
+Downloaded 675/1319 segments
+Downloaded 700/1319 segments
+Downloaded 725/1319 segments
+Downloaded 750/1319 segments
+Downloaded 775/1319 segments
+Downloaded 800/1319 segments
+Downloaded 825/1319 segments
+Downloaded 850/1319 segments
+Downloaded 875/1319 segments
+Downloaded 900/1319 segments
+Downloaded 925/1319 segments
+Downloaded 950/1319 segments
+Downloaded 975/1319 segments
+Downloaded 1000/1319 segments
+Downloaded 1025/1319 segments
+Downloaded 1050/1319 segments
+Downloaded 1075/1319 segments
+Downloaded 1100/1319 segments
+Downloaded 1125/1319 segments
+Downloaded 1150/1319 segments
+Downloaded 1175/1319 segments
+Downloaded 1200/1319 segments
+Downloaded 1225/1319 segments
+Downloaded 1250/1319 segments
+Downloaded 1275/1319 segments
+Downloaded 1300/1319 segments
+Saved outputs/08c203f102344a6ba0be6e481f0d14c8/output.mp4
+[53/55] Processing 37f888b9d8054a5ebd1555993b290a9c
+Downloaded 25/837 segments
+Downloaded 50/837 segments
+Downloaded 75/837 segments
+Downloaded 100/837 segments
+Downloaded 125/837 segments
+Downloaded 150/837 segments
+Downloaded 175/837 segments
+Downloaded 200/837 segments
+Downloaded 225/837 segments
+Downloaded 250/837 segments
+Downloaded 275/837 segments
+Downloaded 300/837 segments
+Downloaded 325/837 segments
+Downloaded 350/837 segments
+Downloaded 375/837 segments
+Downloaded 400/837 segments
+Downloaded 425/837 segments
+Downloaded 450/837 segments
+Downloaded 475/837 segments
+Downloaded 500/837 segments
+Downloaded 525/837 segments
+Downloaded 550/837 segments
+Downloaded 575/837 segments
+Downloaded 600/837 segments
+Downloaded 625/837 segments
+Downloaded 650/837 segments
+Downloaded 675/837 segments
+Downloaded 700/837 segments
+Downloaded 725/837 segments
+Downloaded 750/837 segments
+Downloaded 775/837 segments
+Downloaded 800/837 segments
+Downloaded 825/837 segments
+Downloaded 25/840 segments
+Downloaded 50/840 segments
+Downloaded 75/840 segments
+Downloaded 100/840 segments
+Downloaded 125/840 segments
+Downloaded 150/840 segments
+Downloaded 175/840 segments
+Downloaded 200/840 segments
+Downloaded 225/840 segments
+Downloaded 250/840 segments
+Downloaded 275/840 segments
+Downloaded 300/840 segments
+Downloaded 325/840 segments
+Downloaded 350/840 segments
+Downloaded 375/840 segments
+Downloaded 400/840 segments
+Downloaded 425/840 segments
+Downloaded 450/840 segments
+Downloaded 475/840 segments
+Downloaded 500/840 segments
+Downloaded 525/840 segments
+Downloaded 550/840 segments
+Downloaded 575/840 segments
+Downloaded 600/840 segments
+Downloaded 625/840 segments
+Downloaded 650/840 segments
+Downloaded 675/840 segments
+Downloaded 700/840 segments
+Downloaded 725/840 segments
+Downloaded 750/840 segments
+Downloaded 775/840 segments
+Downloaded 800/840 segments
+Downloaded 825/840 segments
+Saved outputs/37f888b9d8054a5ebd1555993b290a9c/output.mp4
+[54/55] Processing 8d8052c090914be0a501d37acef140b1
+Downloaded 25/1032 segments
+Downloaded 50/1032 segments
+Downloaded 75/1032 segments
+Downloaded 100/1032 segments
+Downloaded 125/1032 segments
+Downloaded 150/1032 segments
+Downloaded 175/1032 segments
+Downloaded 200/1032 segments
+Downloaded 225/1032 segments
+Downloaded 250/1032 segments
+Downloaded 275/1032 segments
+Downloaded 300/1032 segments
+Downloaded 325/1032 segments
+Downloaded 350/1032 segments
+Downloaded 375/1032 segments
+Downloaded 400/1032 segments
+Downloaded 425/1032 segments
+Downloaded 450/1032 segments
+Downloaded 475/1032 segments
+Downloaded 500/1032 segments
+Downloaded 525/1032 segments
+Downloaded 550/1032 segments
+Downloaded 575/1032 segments
+Downloaded 600/1032 segments
+Downloaded 625/1032 segments
+Downloaded 650/1032 segments
+Downloaded 675/1032 segments
+Downloaded 700/1032 segments
+Downloaded 725/1032 segments
+Downloaded 750/1032 segments
+Downloaded 775/1032 segments
+Downloaded 800/1032 segments
+Downloaded 825/1032 segments
+Downloaded 850/1032 segments
+Downloaded 875/1032 segments
+Downloaded 900/1032 segments
+Downloaded 925/1032 segments
+Downloaded 950/1032 segments
+Downloaded 975/1032 segments
+Downloaded 1000/1032 segments
+Downloaded 1025/1032 segments
+Downloaded 25/2031 segments
+Downloaded 50/2031 segments
+Downloaded 75/2031 segments
+Downloaded 100/2031 segments
+Downloaded 125/2031 segments
+Downloaded 150/2031 segments
+Downloaded 175/2031 segments
+Downloaded 200/2031 segments
+Downloaded 225/2031 segments
+Downloaded 250/2031 segments
+Downloaded 275/2031 segments
+Downloaded 300/2031 segments
+Downloaded 325/2031 segments
+Downloaded 350/2031 segments
+Downloaded 375/2031 segments
+Downloaded 400/2031 segments
+Downloaded 425/2031 segments
+Downloaded 450/2031 segments
+Downloaded 475/2031 segments
+Downloaded 500/2031 segments
+Downloaded 525/2031 segments
+Downloaded 550/2031 segments
+Downloaded 575/2031 segments
+Downloaded 600/2031 segments
+Downloaded 625/2031 segments
+Downloaded 650/2031 segments
+Downloaded 675/2031 segments
+Downloaded 700/2031 segments
+Downloaded 725/2031 segments
+Downloaded 750/2031 segments
+Downloaded 775/2031 segments
+Downloaded 800/2031 segments
+Downloaded 825/2031 segments
+Downloaded 850/2031 segments
+Downloaded 875/2031 segments
+Downloaded 900/2031 segments
+Downloaded 925/2031 segments
+Downloaded 950/2031 segments
+Downloaded 975/2031 segments
+Downloaded 1000/2031 segments
+Downloaded 1025/2031 segments
+Downloaded 1050/2031 segments
+Downloaded 1075/2031 segments
+Downloaded 1100/2031 segments
+Downloaded 1125/2031 segments
+Downloaded 1150/2031 segments
+Downloaded 1175/2031 segments
+Downloaded 1200/2031 segments
+Downloaded 1225/2031 segments
+Downloaded 1250/2031 segments
+Downloaded 1275/2031 segments
+Downloaded 1300/2031 segments
+Downloaded 1325/2031 segments
+Downloaded 1350/2031 segments
+Downloaded 1375/2031 segments
+Downloaded 1400/2031 segments
+Downloaded 1425/2031 segments
+Downloaded 1450/2031 segments
+Downloaded 1475/2031 segments
+Downloaded 1500/2031 segments
+Downloaded 1525/2031 segments
+Downloaded 1550/2031 segments
+Downloaded 1575/2031 segments
+Downloaded 1600/2031 segments
+Downloaded 1625/2031 segments
+Downloaded 1650/2031 segments
+Downloaded 1675/2031 segments
+Downloaded 1700/2031 segments
+Downloaded 1725/2031 segments
+Downloaded 1750/2031 segments
+Downloaded 1775/2031 segments
+Downloaded 1800/2031 segments
+Downloaded 1825/2031 segments
+Downloaded 1850/2031 segments
+Downloaded 1875/2031 segments
+Downloaded 1900/2031 segments
+Downloaded 1925/2031 segments
+Downloaded 1950/2031 segments
+Downloaded 1975/2031 segments
+Downloaded 2000/2031 segments
+Downloaded 2025/2031 segments
+Saved outputs/8d8052c090914be0a501d37acef140b1/output.mp4
+[55/55] Processing d1cd53f2b6f74b069d902a0851e05451
+Downloaded 25/663 segments
+Downloaded 50/663 segments
+Downloaded 75/663 segments
+Downloaded 100/663 segments
+Downloaded 125/663 segments
+Downloaded 150/663 segments
+Downloaded 175/663 segments
+Downloaded 200/663 segments
+Downloaded 225/663 segments
+Downloaded 250/663 segments
+Downloaded 275/663 segments
+Downloaded 300/663 segments
+Downloaded 325/663 segments
+Downloaded 350/663 segments
+Downloaded 375/663 segments
+Downloaded 400/663 segments
+Downloaded 425/663 segments
+Downloaded 450/663 segments
+Downloaded 475/663 segments
+Downloaded 500/663 segments
+Downloaded 525/663 segments
+Downloaded 550/663 segments
+Downloaded 575/663 segments
+Downloaded 600/663 segments
+Downloaded 625/663 segments
+Downloaded 650/663 segments
+Downloaded 25/1318 segments
+Downloaded 50/1318 segments
+Downloaded 75/1318 segments
+Downloaded 100/1318 segments
+Downloaded 125/1318 segments
+Downloaded 150/1318 segments
+Downloaded 175/1318 segments
+Downloaded 200/1318 segments
+Downloaded 225/1318 segments
+Downloaded 250/1318 segments
+Downloaded 275/1318 segments
+Downloaded 300/1318 segments
+Downloaded 325/1318 segments
+Downloaded 350/1318 segments
+Downloaded 375/1318 segments
+Downloaded 400/1318 segments
+Downloaded 425/1318 segments
+Downloaded 450/1318 segments
+Downloaded 475/1318 segments
+Downloaded 500/1318 segments
+Downloaded 525/1318 segments
+Downloaded 550/1318 segments
+Downloaded 575/1318 segments
+Downloaded 600/1318 segments
+Downloaded 625/1318 segments
+Downloaded 650/1318 segments
+Downloaded 675/1318 segments
+Downloaded 700/1318 segments
+Downloaded 725/1318 segments
+Downloaded 750/1318 segments
+Downloaded 775/1318 segments
+Downloaded 800/1318 segments
+Downloaded 825/1318 segments
+Downloaded 850/1318 segments
+Downloaded 875/1318 segments
+Downloaded 900/1318 segments
+Downloaded 925/1318 segments
+Downloaded 950/1318 segments
+Downloaded 975/1318 segments
+Downloaded 1000/1318 segments
+Downloaded 1025/1318 segments
+Downloaded 1050/1318 segments
+Downloaded 1075/1318 segments
+Downloaded 1100/1318 segments
+Downloaded 1125/1318 segments
+Downloaded 1150/1318 segments
+Downloaded 1175/1318 segments
+Downloaded 1200/1318 segments
+Downloaded 1225/1318 segments
+Downloaded 1250/1318 segments
+Downloaded 1275/1318 segments
+Downloaded 1300/1318 segments
+Saved outputs/d1cd53f2b6f74b069d902a0851e05451/output.mp4
+(venv) ~/Projects/ScaleUpAcademyScraperV02
+▶ python3 scripts/download_lesson_hls.py --urls urls.txt --cookies cookies.txt --out-root outputs --log-dir logs --cleanup --continue-on-error --delay-on-error 7 --skip-existing
+[1/55] Skipping 75582fe4166945a58e76341ba024978b (output.mp4 exists)
+[2/55] Skipping daef9c6bf5454e258cf01123a69c9294 (output.mp4 exists)
+[3/55] Skipping af38d7bbcd84442ebe351d5b1029b78e (output.mp4 exists)
+[4/55] Skipping 76a2d1e258b440e282a36aa02ff031d8 (output.mp4 exists)
+[5/55] Skipping dc936462a0714896882887d88e8d37d1 (output.mp4 exists)
+[6/55] Skipping b1b41691d46e4984a61d23da8f092880 (output.mp4 exists)
+[7/55] Skipping 413e43103b564179be3b34d1f9746460 (output.mp4 exists)
+[8/55] Skipping 653abcc868e144e6b7816129617c32e9 (output.mp4 exists)
+[9/55] Skipping 803ae13062eb48a8b966eca419e556ee (output.mp4 exists)
+[10/55] Skipping 653afde642314a8588603c7402891be8 (output.mp4 exists)
+[11/55] Skipping b3ebab5c104e4e21bf1924f0383f9f28 (output.mp4 exists)
+[12/55] Skipping 0c838d8a7e584408bf2736738c83a044 (output.mp4 exists)
+[13/55] Skipping 202c6ddc5da94758a786c846c7c04ee0 (output.mp4 exists)
+[14/55] Skipping 1ac4488fc2484003bd293a4cf3d50002 (output.mp4 exists)
+[15/55] Skipping ad6f5f93da324ef7a5e4fc22ae3ae0df (output.mp4 exists)
+[16/55] Skipping 85a62fd1112e4ec6ab0076c04e86512e (output.mp4 exists)
+[17/55] Skipping a1f25b22b8d24c889243674443336f9d (output.mp4 exists)
+[18/55] Skipping e99e858eea59430eb71c9dad0410ded2 (output.mp4 exists)
+[19/55] Skipping bae3011b50af42f9a6529873e78d3051 (output.mp4 exists)
+[20/55] Skipping edad05e2bf1644ed9323aec2753bf541 (output.mp4 exists)
+[21/55] Skipping 8246798e4bf945f7ab9a31301d0dc4df (output.mp4 exists)
+[22/55] Skipping fdc280a222a341d19e731a735b039320 (output.mp4 exists)
+[23/55] Skipping 4713ec4eaee744b6857f1d5a104b3e9c (output.mp4 exists)
+[24/55] Skipping b3023a1b398c4db2b4df2b4d1cfc60f0 (output.mp4 exists)
+[25/55] Skipping 1b3dd0f6519f4cdd8f4c6b9375ce2a60 (output.mp4 exists)
+[26/55] Skipping 458b749d427c47f1bb33a8f3b65d3373 (output.mp4 exists)
+[27/55] Skipping 6e33539b77974feb89b469029c4d9bac (output.mp4 exists)
+[28/55] Skipping a297b99d57e942f0a85a0cf195053af0 (output.mp4 exists)
+[29/55] Skipping e28ed56d12314b26bbd1cd5ed5acf93a (output.mp4 exists)
+[30/55] Skipping 8e4f0226103e4d87a428f2038867b910 (output.mp4 exists)
+[31/55] Skipping 49ee86dc898e4c0a958d0396eacc04c2 (output.mp4 exists)
+[32/55] Skipping d0c1a4a7a1f841d587f6b0b8342848a0 (output.mp4 exists)
+[33/55] Skipping 8a944c51813d44169404e1ec94eb2d8d (output.mp4 exists)
+[34/55] Skipping 746b8d4f45d84b0e82a0c9bc638a4750 (output.mp4 exists)
+[35/55] Skipping 7a8c2c575e634c5aa3a071284415e0cb (output.mp4 exists)
+[36/55] Skipping 51d61faf48fb439f84b88fc08136e75e (output.mp4 exists)
+[37/55] Skipping ebf81d0d7c654f43aa03549f8e84a3b7 (output.mp4 exists)
+[38/55] Skipping 945be11fc89746b2b5168bfb9f5faf16 (output.mp4 exists)
+[39/55] Skipping 77c17a14546340058f2a82a1c59e9e7f (output.mp4 exists)
+[40/55] Skipping dc83c218635c4517bf497dc760a62103 (output.mp4 exists)
+[41/55] Skipping 9f66e007610c407ca45959b8bf4115bd (output.mp4 exists)
+[42/55] Skipping a02b694a897640f9bdda91eeb4fa51de (output.mp4 exists)
+[43/55] Skipping 221fb7ff1e804be99c3dad50ed6dd5b9 (output.mp4 exists)
+[44/55] Skipping ee68c261986b4287b33524a8678946f8 (output.mp4 exists)
+[45/55] Skipping d132c8cad9404500b1321d28d3dc7cae (output.mp4 exists)
+[46/55] Skipping cebf3a50b32043df9aef646635f7abf4 (output.mp4 exists)
+[47/55] Skipping a4cd5922b7e945d990094e5cb730eca9 (output.mp4 exists)
+[48/55] Skipping 8a1e3c7a2f6c4984abb85988d8812f74 (output.mp4 exists)
+[49/55] Skipping 2603fa31c2824c95a2dc7b1176ab7a30 (output.mp4 exists)
+[50/55] Skipping 1aff07bdf7c0482bb57a76018d0a8305 (output.mp4 exists)
+[51/55] Skipping 640606e524694ebe8c14b50029169d1e (output.mp4 exists)
+[52/55] Skipping 08c203f102344a6ba0be6e481f0d14c8 (output.mp4 exists)
+[53/55] Skipping 37f888b9d8054a5ebd1555993b290a9c (output.mp4 exists)
+[54/55] Skipping 8d8052c090914be0a501d37acef140b1 (output.mp4 exists)
+[55/55] Skipping d1cd53f2b6f74b069d902a0851e05451 (output.mp4 exists)
+(venv) ~/Projects/ScaleUpAcademyScraperV02
+▶ python3 scripts/extract_titles_csv.py --urls urls.txt --cookies cookies.txt --out lessons.csv
+[1/55] 1.Bienvenida y felicitaciones - 1. Empieza Aquí · Scaleup Academy
+[2/55] 2. Conoce al creador - 1. Empieza Aquí · Scaleup Academy
+[3/55] 3. Propósito de AI Automator - 1. Empieza Aquí · Scaleup Academy
+[4/55] Funcionamiento de Bolsa de Trabajo - 1. Empieza Aquí · Scaleup Academy
+[5/55] Retroalimentación - 1. Empieza Aquí · Scaleup Academy
+[6/55] 1. Cambiando paradigmas - 2. Maximo Potencial · Scaleup Academy
+[7/55] N8N por dentro - 4. Fundamentos de IA · Scaleup Academy
+[8/55] Nodos & Triggers - 4. Fundamentos de IA · Scaleup Academy
+[9/55] Como importar una plantilla en N8N (Teoría) - 4. Fundamentos de IA · Scaleup Academy
+[10/55] Manipulación de Datos SET n8n - 4. Fundamentos de IA · Scaleup Academy
+[11/55] Como pinnear Data - 4. Fundamentos de IA · Scaleup Academy
+[12/55] Método POST/PUT/GET - 4. Fundamentos de IA · Scaleup Academy
+[13/55] Integrar GHL QAuth V2 con N8N - 4. Fundamentos de IA · Scaleup Academy
+[14/55] Integrar Postgress con N8N - 4. Fundamentos de IA · Scaleup Academy
+[15/55] Integrar Google Docs con N8N - 4. Fundamentos de IA · Scaleup Academy
+[16/55] Integrar Open AI en N8N - 4. Fundamentos de IA · Scaleup Academy
+[17/55] Instala tu Servidor VPS - 5. Instala tu Servidor VPS · Scaleup Academy
+[18/55] Instala y Integra Postgress - 5. Instala tu Servidor VPS · Scaleup Academy
+[19/55] Instala y Integra Redis - 5. Instala tu Servidor VPS · Scaleup Academy
+[20/55] Instala y integra Minio(S3) con N8N - 5. Instala tu Servidor VPS · Scaleup Academy
+[21/55] Actualiza N8N en Hostinger - 5. Instala tu Servidor VPS · Scaleup Academy
+[22/55] Primeros Pasos - 7. Conversation AI · Scaleup Academy
+[23/55] Prompt para Agente de Voz CASO REAL - 8. Tu Primer Agente de Voz IA · Scaleup Academy
+[24/55] Recorrido completo por Rettel AI - 8. Tu Primer Agente de Voz IA · Scaleup Academy
+[25/55] Crear una cuenta de Rettel AI - 8. Tu Primer Agente de Voz IA · Scaleup Academy
+[26/55] Primer Paso - 8. Tu Primer Agente de Voz IA · Scaleup Academy
+[27/55] Conectar un numero de telefono/ CALLER ID - 8. Tu Primer Agente de Voz IA · Scaleup Academy
+[28/55] Realizar LLamada Rettel*GHL*N8N - 8. Tu Primer Agente de Voz IA · Scaleup Academy
+[29/55] Verificar Disponibilidad Rettel**GHL - 8. Tu Primer Agente de Voz IA · Scaleup Academy
+[30/55] Agendar Cita Rettel*GHL - 8. Tu Primer Agente de Voz IA · Scaleup Academy
+[31/55] Endpoint de la llamada - 8. Tu Primer Agente de Voz IA · Scaleup Academy
+[32/55] Automatizaciones de Seguimiento - 8. Tu Primer Agente de Voz IA · Scaleup Academy
+[33/55] Parte 2 de automatización - 8. Tu Primer Agente de Voz IA · Scaleup Academy
+[34/55] Workflow Agente IA Básico N8N - 9. N8N + GHL Intensivo · Scaleup Academy
+[35/55] Instala las Plantillas N8N - 9. N8N + GHL Intensivo · Scaleup Academy
+[36/55] Recibiendo los mensajes de Texto - 9. N8N + GHL Intensivo · Scaleup Academy
+[37/55] Recibiendo imagenes y audios - 9. N8N + GHL Intensivo · Scaleup Academy
+[38/55] Memoria del Agente Code mensajes 3 partes - 9. N8N + GHL Intensivo · Scaleup Academy
+[39/55] Como comprar el Número para enviar mensajes API V2 - 9. N8N + GHL Intensivo · Scaleup Academy
+[40/55] API Mensajes de GHL Versión 2.0 - 9. N8N + GHL Intensivo · Scaleup Academy
+[41/55] Convierte tu Agente IA a Omnicanal! - 9. N8N + GHL Intensivo · Scaleup Academy
+[42/55] Genera Audios con Eleven labs - 9. N8N + GHL Intensivo · Scaleup Academy
+[43/55] Envia audios S3(Minio) con GHL - 9. N8N + GHL Intensivo · Scaleup Academy
+[44/55] Verifica disponibilidad /Agenda Cita - 9. N8N + GHL Intensivo · Scaleup Academy
+[45/55] Verificar y Agendar Citas 10/07/25 - 9. N8N + GHL Intensivo · Scaleup Academy
+[46/55] Masterclass Linkedin 1/05/2025 - Buyer Persona - 11. Adquisición + Ventas Blue Print. · Scaleup Academy
+[47/55] Linkedin Masterclass usando Airtable 29/05(2025 - 11. Adquisición + Ventas Blue Print. · Scaleup Academy
+[48/55] #5 Linkedin 26/06/2025 - Optimizacion de perfiles - 11. Adquisición + Ventas Blue Print. · Scaleup Academy
+[49/55] Live_chat y Whatsapp API Versión 2 - 14. Maestría N8N y GHL · Scaleup Academy
+[50/55] Subworkflow Añadir Etiquetas - 14. Maestría N8N y GHL · Scaleup Academy
+[51/55] Subworkflow- Actualizar información - 14. Maestría N8N y GHL · Scaleup Academy
+[52/55] Agente IA Mensajes de Seguimiento Personalizado - 14. Maestría N8N y GHL · Scaleup Academy
+[53/55] Gestión avanza de crendenciales en n8n - 14. Maestría N8N y GHL · Scaleup Academy
+[54/55] Cómo enviar imagenes y texto de manera dinamica - 14. Maestría N8N y GHL · Scaleup Academy
+[55/55] Envío de audios y textos en un agente humanizado - 14. Maestría N8N y GHL · Scaleup Academy
+Wrote lessons.csv
+(venv) ~/Projects/ScaleUpAcademyScraperV02
+▶ python3 scripts/clean_lessons_csv.py --in lessons.csv --out lessons_clean.csv
+Wrote lessons_clean.csv
+(venv) ~/Projects/ScaleUpAcademyScraperV02
+▶ python3 scripts/organize_outputs.py --csv lessons_clean.csv --outputs outputs --dest output_tree --dry-run
+  File "/home/mathias/Projects/ScaleUpAcademyScraperV02/scripts/organize_outputs.py", line 17
+    text = re.sub(r"[<>:\\"/|?*\n\r\t]", " ", text)
+                            ^
+SyntaxError: invalid syntax
+(venv) ~/Projects/ScaleUpAcademyScraperV02
+▶ python3 scripts/organize_outputs.py --csv lessons_clean.csv --outputs outputs --dest output_tree --dry-run
+  File "/home/mathias/Projects/ScaleUpAcademyScraperV02/scripts/organize_outputs.py", line 17
+    text = re.sub(r'[<>:"/|?*\n\r\t]', " ", text)
+IndentationError: unexpected indent
+(venv) ~/Projects/ScaleUpAcademyScraperV02
+▶ python3 scripts/organize_outputs.py --csv lessons_clean.csv --outputs outputs --dest output_tree --dry-run
+outputs/75582fe4166945a58e76341ba024978b/output.mp4 -> output_tree/01 - Empieza Aqui/01.01 - 1.Bienvenida y felicitaciones - 1. Empieza Aqui.mp4
+outputs/daef9c6bf5454e258cf01123a69c9294/output.mp4 -> output_tree/01 - Empieza Aqui/01.02 - 2. Conoce al creador - 1. Empieza Aqui.mp4
+outputs/af38d7bbcd84442ebe351d5b1029b78e/output.mp4 -> output_tree/01 - Empieza Aqui/01.03 - 3. Proposito de AI Automator - 1. Empieza Aqui.mp4
+outputs/76a2d1e258b440e282a36aa02ff031d8/output.mp4 -> output_tree/01 - Empieza Aqui/01.04 - Funcionamiento de Bolsa de Trabajo - 1. Empieza Aqui.mp4
+outputs/dc936462a0714896882887d88e8d37d1/output.mp4 -> output_tree/01 - Empieza Aqui/01.05 - Retroalimentacion - 1. Empieza Aqui.mp4
+outputs/b1b41691d46e4984a61d23da8f092880/output.mp4 -> output_tree/02 - Maximo Potencial/02.01 - 1. Cambiando paradigmas - 2. Maximo Potencial.mp4
+outputs/413e43103b564179be3b34d1f9746460/output.mp4 -> output_tree/04 - Fundamentos de IA/04.01 - N8N por dentro - 4. Fundamentos de IA.mp4
+outputs/653abcc868e144e6b7816129617c32e9/output.mp4 -> output_tree/04 - Fundamentos de IA/04.02 - Nodos & Triggers - 4. Fundamentos de IA.mp4
+outputs/803ae13062eb48a8b966eca419e556ee/output.mp4 -> output_tree/04 - Fundamentos de IA/04.03 - Como importar una plantilla en N8N (Teoria) - 4. Fundamentos de IA.mp4
+outputs/653afde642314a8588603c7402891be8/output.mp4 -> output_tree/04 - Fundamentos de IA/04.04 - Manipulacion de Datos SET n8n - 4. Fundamentos de IA.mp4
+outputs/b3ebab5c104e4e21bf1924f0383f9f28/output.mp4 -> output_tree/04 - Fundamentos de IA/04.05 - Como pinnear Data - 4. Fundamentos de IA.mp4
+outputs/0c838d8a7e584408bf2736738c83a044/output.mp4 -> output_tree/04 - Fundamentos de IA/04.06 - Metodo POST PUT GET - 4. Fundamentos de IA.mp4
+outputs/202c6ddc5da94758a786c846c7c04ee0/output.mp4 -> output_tree/04 - Fundamentos de IA/04.07 - Integrar GHL QAuth V2 con N8N - 4. Fundamentos de IA.mp4
+outputs/1ac4488fc2484003bd293a4cf3d50002/output.mp4 -> output_tree/04 - Fundamentos de IA/04.08 - Integrar Postgress con N8N - 4. Fundamentos de IA.mp4
+outputs/ad6f5f93da324ef7a5e4fc22ae3ae0df/output.mp4 -> output_tree/04 - Fundamentos de IA/04.09 - Integrar Google Docs con N8N - 4. Fundamentos de IA.mp4
+outputs/85a62fd1112e4ec6ab0076c04e86512e/output.mp4 -> output_tree/04 - Fundamentos de IA/04.10 - Integrar Open AI en N8N - 4. Fundamentos de IA.mp4
+outputs/a1f25b22b8d24c889243674443336f9d/output.mp4 -> output_tree/05 - Instala tu Servidor VPS/05.01 - Instala tu Servidor VPS - 5. Instala tu Servidor VPS.mp4
+outputs/e99e858eea59430eb71c9dad0410ded2/output.mp4 -> output_tree/05 - Instala tu Servidor VPS/05.02 - Instala y Integra Postgress - 5. Instala tu Servidor VPS.mp4
+outputs/bae3011b50af42f9a6529873e78d3051/output.mp4 -> output_tree/05 - Instala tu Servidor VPS/05.03 - Instala y Integra Redis - 5. Instala tu Servidor VPS.mp4
+outputs/edad05e2bf1644ed9323aec2753bf541/output.mp4 -> output_tree/05 - Instala tu Servidor VPS/05.04 - Instala y integra Minio(S3) con N8N - 5. Instala tu Servidor VPS.mp4
+outputs/8246798e4bf945f7ab9a31301d0dc4df/output.mp4 -> output_tree/05 - Instala tu Servidor VPS/05.05 - Actualiza N8N en Hostinger - 5. Instala tu Servidor VPS.mp4
+outputs/fdc280a222a341d19e731a735b039320/output.mp4 -> output_tree/07 - Conversation AI/07.01 - Primeros Pasos - 7. Conversation AI.mp4
+outputs/4713ec4eaee744b6857f1d5a104b3e9c/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.01 - Prompt para Agente de Voz CASO REAL - 8. Tu Primer Agente de Voz IA.mp4
+outputs/b3023a1b398c4db2b4df2b4d1cfc60f0/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.02 - Recorrido completo por Rettel AI - 8. Tu Primer Agente de Voz IA.mp4
+outputs/1b3dd0f6519f4cdd8f4c6b9375ce2a60/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.03 - Crear una cuenta de Rettel AI - 8. Tu Primer Agente de Voz IA.mp4
+outputs/458b749d427c47f1bb33a8f3b65d3373/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.04 - Primer Paso - 8. Tu Primer Agente de Voz IA.mp4
+outputs/6e33539b77974feb89b469029c4d9bac/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.05 - Conectar un numero de telefono CALLER ID - 8. Tu Primer Agente de Voz IA.mp4
+outputs/a297b99d57e942f0a85a0cf195053af0/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.06 - Realizar LLamada Rettel GHL N8N - 8. Tu Primer Agente de Voz IA.mp4
+outputs/e28ed56d12314b26bbd1cd5ed5acf93a/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.07 - Verificar Disponibilidad Rettel GHL - 8. Tu Primer Agente de Voz IA.mp4
+outputs/8e4f0226103e4d87a428f2038867b910/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.08 - Agendar Cita Rettel GHL - 8. Tu Primer Agente de Voz IA.mp4
+outputs/49ee86dc898e4c0a958d0396eacc04c2/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.09 - Endpoint de la llamada - 8. Tu Primer Agente de Voz IA.mp4
+outputs/d0c1a4a7a1f841d587f6b0b8342848a0/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.10 - Automatizaciones de Seguimiento - 8. Tu Primer Agente de Voz IA.mp4
+outputs/8a944c51813d44169404e1ec94eb2d8d/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.11 - Parte 2 de automatizacion - 8. Tu Primer Agente de Voz IA.mp4
+outputs/746b8d4f45d84b0e82a0c9bc638a4750/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.01 - Workflow Agente IA Basico N8N - 9. N8N + GHL Intensivo.mp4
+outputs/7a8c2c575e634c5aa3a071284415e0cb/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.02 - Instala las Plantillas N8N - 9. N8N + GHL Intensivo.mp4
+outputs/51d61faf48fb439f84b88fc08136e75e/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.03 - Recibiendo los mensajes de Texto - 9. N8N + GHL Intensivo.mp4
+outputs/ebf81d0d7c654f43aa03549f8e84a3b7/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.04 - Recibiendo imagenes y audios - 9. N8N + GHL Intensivo.mp4
+outputs/945be11fc89746b2b5168bfb9f5faf16/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.05 - Memoria del Agente Code mensajes 3 partes - 9. N8N + GHL Intensivo.mp4
+outputs/77c17a14546340058f2a82a1c59e9e7f/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.06 - Como comprar el Numero para enviar mensajes API V2 - 9. N8N + GHL Intensivo.mp4
+outputs/dc83c218635c4517bf497dc760a62103/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.07 - API Mensajes de GHL Version 2.0 - 9. N8N + GHL Intensivo.mp4
+outputs/9f66e007610c407ca45959b8bf4115bd/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.08 - Convierte tu Agente IA a Omnicanal! - 9. N8N + GHL Intensivo.mp4
+outputs/a02b694a897640f9bdda91eeb4fa51de/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.09 - Genera Audios con Eleven labs - 9. N8N + GHL Intensivo.mp4
+outputs/221fb7ff1e804be99c3dad50ed6dd5b9/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.10 - Envia audios S3(Minio) con GHL - 9. N8N + GHL Intensivo.mp4
+outputs/ee68c261986b4287b33524a8678946f8/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.11 - Verifica disponibilidad Agenda Cita - 9. N8N + GHL Intensivo.mp4
+outputs/d132c8cad9404500b1321d28d3dc7cae/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.12 - Verificar y Agendar Citas 10 07 25 - 9. N8N + GHL Intensivo.mp4
+outputs/cebf3a50b32043df9aef646635f7abf4/output.mp4 -> output_tree/11 - Adquisicion + Ventas Blue Print/11.01 - Masterclass Linkedin 1 05 2025 - Buyer Persona - 11. Adquisicion + Ventas Blue Print.mp4
+outputs/a4cd5922b7e945d990094e5cb730eca9/output.mp4 -> output_tree/11 - Adquisicion + Ventas Blue Print/11.02 - Linkedin Masterclass usando Airtable 29 05(2025 - 11. Adquisicion + Ventas Blue Print.mp4
+outputs/8a1e3c7a2f6c4984abb85988d8812f74/output.mp4 -> output_tree/00 - Optimizacion de perfiles - 11. Adquisicion + Ventas Blue Print/00.01 - #5 Linkedin 26 06 2025 - Optimizacion de perfiles - 11. Adquisicion + Ventas Blue Print.mp4
+outputs/2603fa31c2824c95a2dc7b1176ab7a30/output.mp4 -> output_tree/14 - Maestria N8N y GHL/14.01 - Live_chat y Whatsapp API Version 2 - 14. Maestria N8N y GHL.mp4
+outputs/1aff07bdf7c0482bb57a76018d0a8305/output.mp4 -> output_tree/14 - Maestria N8N y GHL/14.02 - Subworkflow Anadir Etiquetas - 14. Maestria N8N y GHL.mp4
+outputs/640606e524694ebe8c14b50029169d1e/output.mp4 -> output_tree/14 - Maestria N8N y GHL/14.03 - Subworkflow- Actualizar informacion - 14. Maestria N8N y GHL.mp4
+outputs/08c203f102344a6ba0be6e481f0d14c8/output.mp4 -> output_tree/14 - Maestria N8N y GHL/14.04 - Agente IA Mensajes de Seguimiento Personalizado - 14. Maestria N8N y GHL.mp4
+outputs/37f888b9d8054a5ebd1555993b290a9c/output.mp4 -> output_tree/14 - Maestria N8N y GHL/14.05 - Gestion avanza de crendenciales en n8n - 14. Maestria N8N y GHL.mp4
+outputs/8d8052c090914be0a501d37acef140b1/output.mp4 -> output_tree/14 - Maestria N8N y GHL/14.06 - Como enviar imagenes y texto de manera dinamica - 14. Maestria N8N y GHL.mp4
+outputs/d1cd53f2b6f74b069d902a0851e05451/output.mp4 -> output_tree/14 - Maestria N8N y GHL/14.07 - Envio de audios y textos en un agente humanizado - 14. Maestria N8N y GHL.mp4
+(venv) ~/Projects/ScaleUpAcademyScraperV02
+▶ python3 scripts/organize_outputs.py --csv lessons_clean.csv --outputs outputs --dest output_tree --dry-run
+outputs/75582fe4166945a58e76341ba024978b/output.mp4 -> output_tree/01 - Empieza Aqui/01.01 - 1.Bienvenida y felicitaciones - 1. Empieza Aqui.mp4
+outputs/daef9c6bf5454e258cf01123a69c9294/output.mp4 -> output_tree/01 - Empieza Aqui/01.02 - 2. Conoce al creador - 1. Empieza Aqui.mp4
+outputs/af38d7bbcd84442ebe351d5b1029b78e/output.mp4 -> output_tree/01 - Empieza Aqui/01.03 - 3. Proposito de AI Automator - 1. Empieza Aqui.mp4
+outputs/76a2d1e258b440e282a36aa02ff031d8/output.mp4 -> output_tree/01 - Empieza Aqui/01.04 - Funcionamiento de Bolsa de Trabajo - 1. Empieza Aqui.mp4
+outputs/dc936462a0714896882887d88e8d37d1/output.mp4 -> output_tree/01 - Empieza Aqui/01.05 - Retroalimentacion - 1. Empieza Aqui.mp4
+outputs/b1b41691d46e4984a61d23da8f092880/output.mp4 -> output_tree/02 - Maximo Potencial/02.01 - 1. Cambiando paradigmas - 2. Maximo Potencial.mp4
+outputs/413e43103b564179be3b34d1f9746460/output.mp4 -> output_tree/04 - Fundamentos de IA/04.01 - N8N por dentro - 4. Fundamentos de IA.mp4
+outputs/653abcc868e144e6b7816129617c32e9/output.mp4 -> output_tree/04 - Fundamentos de IA/04.02 - Nodos & Triggers - 4. Fundamentos de IA.mp4
+outputs/803ae13062eb48a8b966eca419e556ee/output.mp4 -> output_tree/04 - Fundamentos de IA/04.03 - Como importar una plantilla en N8N (Teoria) - 4. Fundamentos de IA.mp4
+outputs/653afde642314a8588603c7402891be8/output.mp4 -> output_tree/04 - Fundamentos de IA/04.04 - Manipulacion de Datos SET n8n - 4. Fundamentos de IA.mp4
+outputs/b3ebab5c104e4e21bf1924f0383f9f28/output.mp4 -> output_tree/04 - Fundamentos de IA/04.05 - Como pinnear Data - 4. Fundamentos de IA.mp4
+outputs/0c838d8a7e584408bf2736738c83a044/output.mp4 -> output_tree/04 - Fundamentos de IA/04.06 - Metodo POST PUT GET - 4. Fundamentos de IA.mp4
+outputs/202c6ddc5da94758a786c846c7c04ee0/output.mp4 -> output_tree/04 - Fundamentos de IA/04.07 - Integrar GHL QAuth V2 con N8N - 4. Fundamentos de IA.mp4
+outputs/1ac4488fc2484003bd293a4cf3d50002/output.mp4 -> output_tree/04 - Fundamentos de IA/04.08 - Integrar Postgress con N8N - 4. Fundamentos de IA.mp4
+outputs/ad6f5f93da324ef7a5e4fc22ae3ae0df/output.mp4 -> output_tree/04 - Fundamentos de IA/04.09 - Integrar Google Docs con N8N - 4. Fundamentos de IA.mp4
+outputs/85a62fd1112e4ec6ab0076c04e86512e/output.mp4 -> output_tree/04 - Fundamentos de IA/04.10 - Integrar Open AI en N8N - 4. Fundamentos de IA.mp4
+outputs/a1f25b22b8d24c889243674443336f9d/output.mp4 -> output_tree/05 - Instala tu Servidor VPS/05.01 - Instala tu Servidor VPS - 5. Instala tu Servidor VPS.mp4
+outputs/e99e858eea59430eb71c9dad0410ded2/output.mp4 -> output_tree/05 - Instala tu Servidor VPS/05.02 - Instala y Integra Postgress - 5. Instala tu Servidor VPS.mp4
+outputs/bae3011b50af42f9a6529873e78d3051/output.mp4 -> output_tree/05 - Instala tu Servidor VPS/05.03 - Instala y Integra Redis - 5. Instala tu Servidor VPS.mp4
+outputs/edad05e2bf1644ed9323aec2753bf541/output.mp4 -> output_tree/05 - Instala tu Servidor VPS/05.04 - Instala y integra Minio(S3) con N8N - 5. Instala tu Servidor VPS.mp4
+outputs/8246798e4bf945f7ab9a31301d0dc4df/output.mp4 -> output_tree/05 - Instala tu Servidor VPS/05.05 - Actualiza N8N en Hostinger - 5. Instala tu Servidor VPS.mp4
+outputs/fdc280a222a341d19e731a735b039320/output.mp4 -> output_tree/07 - Conversation AI/07.01 - Primeros Pasos - 7. Conversation AI.mp4
+outputs/4713ec4eaee744b6857f1d5a104b3e9c/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.01 - Prompt para Agente de Voz CASO REAL - 8. Tu Primer Agente de Voz IA.mp4
+outputs/b3023a1b398c4db2b4df2b4d1cfc60f0/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.02 - Recorrido completo por Rettel AI - 8. Tu Primer Agente de Voz IA.mp4
+outputs/1b3dd0f6519f4cdd8f4c6b9375ce2a60/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.03 - Crear una cuenta de Rettel AI - 8. Tu Primer Agente de Voz IA.mp4
+outputs/458b749d427c47f1bb33a8f3b65d3373/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.04 - Primer Paso - 8. Tu Primer Agente de Voz IA.mp4
+outputs/6e33539b77974feb89b469029c4d9bac/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.05 - Conectar un numero de telefono CALLER ID - 8. Tu Primer Agente de Voz IA.mp4
+outputs/a297b99d57e942f0a85a0cf195053af0/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.06 - Realizar LLamada Rettel GHL N8N - 8. Tu Primer Agente de Voz IA.mp4
+outputs/e28ed56d12314b26bbd1cd5ed5acf93a/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.07 - Verificar Disponibilidad Rettel GHL - 8. Tu Primer Agente de Voz IA.mp4
+outputs/8e4f0226103e4d87a428f2038867b910/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.08 - Agendar Cita Rettel GHL - 8. Tu Primer Agente de Voz IA.mp4
+outputs/49ee86dc898e4c0a958d0396eacc04c2/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.09 - Endpoint de la llamada - 8. Tu Primer Agente de Voz IA.mp4
+outputs/d0c1a4a7a1f841d587f6b0b8342848a0/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.10 - Automatizaciones de Seguimiento - 8. Tu Primer Agente de Voz IA.mp4
+outputs/8a944c51813d44169404e1ec94eb2d8d/output.mp4 -> output_tree/08 - Tu Primer Agente de Voz IA/08.11 - Parte 2 de automatizacion - 8. Tu Primer Agente de Voz IA.mp4
+outputs/746b8d4f45d84b0e82a0c9bc638a4750/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.01 - Workflow Agente IA Basico N8N - 9. N8N + GHL Intensivo.mp4
+outputs/7a8c2c575e634c5aa3a071284415e0cb/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.02 - Instala las Plantillas N8N - 9. N8N + GHL Intensivo.mp4
+outputs/51d61faf48fb439f84b88fc08136e75e/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.03 - Recibiendo los mensajes de Texto - 9. N8N + GHL Intensivo.mp4
+outputs/ebf81d0d7c654f43aa03549f8e84a3b7/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.04 - Recibiendo imagenes y audios - 9. N8N + GHL Intensivo.mp4
+outputs/945be11fc89746b2b5168bfb9f5faf16/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.05 - Memoria del Agente Code mensajes 3 partes - 9. N8N + GHL Intensivo.mp4
+outputs/77c17a14546340058f2a82a1c59e9e7f/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.06 - Como comprar el Numero para enviar mensajes API V2 - 9. N8N + GHL Intensivo.mp4
+outputs/dc83c218635c4517bf497dc760a62103/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.07 - API Mensajes de GHL Version 2.0 - 9. N8N + GHL Intensivo.mp4
+outputs/9f66e007610c407ca45959b8bf4115bd/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.08 - Convierte tu Agente IA a Omnicanal! - 9. N8N + GHL Intensivo.mp4
+outputs/a02b694a897640f9bdda91eeb4fa51de/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.09 - Genera Audios con Eleven labs - 9. N8N + GHL Intensivo.mp4
+outputs/221fb7ff1e804be99c3dad50ed6dd5b9/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.10 - Envia audios S3(Minio) con GHL - 9. N8N + GHL Intensivo.mp4
+outputs/ee68c261986b4287b33524a8678946f8/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.11 - Verifica disponibilidad Agenda Cita - 9. N8N + GHL Intensivo.mp4
+outputs/d132c8cad9404500b1321d28d3dc7cae/output.mp4 -> output_tree/09 - N8N + GHL Intensivo/09.12 - Verificar y Agendar Citas 10 07 25 - 9. N8N + GHL Intensivo.mp4
+outputs/cebf3a50b32043df9aef646635f7abf4/output.mp4 -> output_tree/11 - Adquisicion + Ventas Blue Print/11.01 - Masterclass Linkedin 1 05 2025 - Buyer Persona - 11. Adquisicion + Ventas Blue Print.mp4
+outputs/a4cd5922b7e945d990094e5cb730eca9/output.mp4 -> output_tree/11 - Adquisicion + Ventas Blue Print/11.02 - Linkedin Masterclass usando Airtable 29 05(2025 - 11. Adquisicion + Ventas Blue Print.mp4
+outputs/8a1e3c7a2f6c4984abb85988d8812f74/output.mp4 -> output_tree/11 - Adquisicion + Ventas Blue Print/11.03 - #5 Linkedin 26 06 2025 - Optimizacion de perfiles - 11. Adquisicion + Ventas Blue Print.mp4
+outputs/2603fa31c2824c95a2dc7b1176ab7a30/output.mp4 -> output_tree/14 - Maestria N8N y GHL/14.01 - Live_chat y Whatsapp API Version 2 - 14. Maestria N8N y GHL.mp4
+outputs/1aff07bdf7c0482bb57a76018d0a8305/output.mp4 -> output_tree/14 - Maestria N8N y GHL/14.02 - Subworkflow Anadir Etiquetas - 14. Maestria N8N y GHL.mp4
+outputs/640606e524694ebe8c14b50029169d1e/output.mp4 -> output_tree/14 - Maestria N8N y GHL/14.03 - Subworkflow- Actualizar informacion - 14. Maestria N8N y GHL.mp4
+outputs/08c203f102344a6ba0be6e481f0d14c8/output.mp4 -> output_tree/14 - Maestria N8N y GHL/14.04 - Agente IA Mensajes de Seguimiento Personalizado - 14. Maestria N8N y GHL.mp4
+outputs/37f888b9d8054a5ebd1555993b290a9c/output.mp4 -> output_tree/14 - Maestria N8N y GHL/14.05 - Gestion avanza de crendenciales en n8n - 14. Maestria N8N y GHL.mp4
+outputs/8d8052c090914be0a501d37acef140b1/output.mp4 -> output_tree/14 - Maestria N8N y GHL/14.06 - Como enviar imagenes y texto de manera dinamica - 14. Maestria N8N y GHL.mp4
+outputs/d1cd53f2b6f74b069d902a0851e05451/output.mp4 -> output_tree/14 - Maestria N8N y GHL/14.07 - Envio de audios y textos en un agente humanizado - 14. Maestria N8N y GHL.mp4
+(venv) ~/Projects/ScaleUpAcademyScraperV02
+▶ python3 scripts/organize_outputs.py --csv lessons_clean.csv --outputs outputs --dest output_tree
+(venv) ~/Projects/ScaleUpAcademyScraperV02
+▶ 
